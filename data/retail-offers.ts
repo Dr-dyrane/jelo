@@ -3363,8 +3363,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Blemish Gel Moisturiser",
       "50 ml",
       {
-        observedAt: "2026-11-27T20:17:53Z",
-        expiresAt: "2026-11-28T20:17:53Z",
+        observedAt: "2026-11-28T19:48:20Z",
+        expiresAt: "2026-11-29T19:48:20Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4963,8 +4963,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "BALANCE Niacinamide Blemish Recovery Serum Clear 30ml",
       "30 ml",
       {
-        observedAt: "2026-11-27T20:17:53Z",
-        expiresAt: "2026-11-28T20:17:53Z",
+        observedAt: "2026-11-28T19:48:20Z",
+        expiresAt: "2026-11-29T19:48:20Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5042,8 +5042,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-11-27T20:17:54Z",
-        expiresAt: "2026-11-28T20:17:54Z",
+        observedAt: "2026-11-28T19:48:15Z",
+        expiresAt: "2026-11-29T19:48:15Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6512,8 +6512,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "De La Cruz Acne Treatment With 10% Sulfur Ointment 2.6 oz 73.7g",
       "73.7 g",
       {
-        observedAt: "2026-11-27T20:17:53Z",
-        expiresAt: "2026-11-28T20:17:53Z",
+        observedAt: "2026-11-28T19:48:19Z",
+        expiresAt: "2026-11-29T19:48:19Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
