@@ -3440,8 +3440,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Vitamin C Body Lotion 400ml",
       "400 ml",
       {
-        observedAt: "2026-11-27T20:48:04Z",
-        expiresAt: "2026-11-28T20:48:04Z",
+        observedAt: "2026-11-28T20:17:54Z",
+        expiresAt: "2026-11-29T20:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6770,8 +6770,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "TRESemme Keratin Smooth Weightless Conditioner 828ml",
       "828 ml",
       {
-        observedAt: "2026-11-27T20:48:04Z",
-        expiresAt: "2026-11-28T20:48:04Z",
+        observedAt: "2026-11-28T20:17:55Z",
+        expiresAt: "2026-11-29T20:17:55Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
