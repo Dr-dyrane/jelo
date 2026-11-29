@@ -3965,8 +3965,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "SKIN BY ZARON -VITAMIN C (Brightening & Moisturizing) Body Lotion 500ml",
       "500 ml",
       {
-        observedAt: "2026-11-28T04:47:58Z",
-        expiresAt: "2026-11-29T04:47:58Z",
+        observedAt: "2026-11-29T04:17:54Z",
+        expiresAt: "2026-11-30T04:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -4648,8 +4648,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin UreaRepair Plus 10% Urea Body Lotion, for Very Dry Skin, 250ml",
       "250 ml",
       {
-        observedAt: "2026-11-28T04:47:58Z",
-        expiresAt: "2026-11-29T04:47:58Z",
+        observedAt: "2026-11-29T04:17:54Z",
+        expiresAt: "2026-11-30T04:17:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7710,8 +7710,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS A Control Azelaic Acid Cream 50ml",
       "50 ml",
       {
-        observedAt: "2026-11-28T04:47:58Z",
-        expiresAt: "2026-11-29T04:47:58Z",
+        observedAt: "2026-11-29T04:17:54Z",
+        expiresAt: "2026-11-30T04:17:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
