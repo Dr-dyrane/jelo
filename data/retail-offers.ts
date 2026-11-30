@@ -548,8 +548,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Vanilla Cashmere Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-11-29T08:48:00Z",
-        expiresAt: "2026-11-30T08:48:00Z",
+        observedAt: "2026-11-30T08:17:53Z",
+        expiresAt: "2026-12-01T08:17:53Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -1917,8 +1917,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave Foaming Cleanser For Normal To Oily Skin 8fl oz 236ml",
       "236 ml",
       {
-        observedAt: "2026-11-26T05:18:14Z",
-        expiresAt: "2026-11-27T05:18:14Z",
+        observedAt: "2026-11-30T08:17:54Z",
+        expiresAt: "2026-12-01T08:17:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7491,8 +7491,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Effaclar Purifying Foaming Gel Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-11-29T08:47:59Z",
-        expiresAt: "2026-11-30T08:47:59Z",
+        observedAt: "2026-11-30T08:17:54Z",
+        expiresAt: "2026-12-01T08:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8796,8 +8796,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Smoother Glycolic Acid Exfoliating Body Wash16.9 oz",
       "16.9 oz / 500 mL",
       {
-        observedAt: "2026-11-29T08:47:58Z",
-        expiresAt: "2026-11-30T08:47:58Z",
+        observedAt: "2026-11-30T08:17:52Z",
+        expiresAt: "2026-12-01T08:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
