@@ -8095,8 +8095,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium BHA liquid Exfoliant 2% 120 ML / 4.0 FL OZ",
       "4.0 fl oz / 120 mL",
       {
-        observedAt: "2026-11-29T22:18:43Z",
-        expiresAt: "2026-11-30T22:18:43Z",
+        observedAt: "2026-11-30T21:48:37Z",
+        expiresAt: "2026-12-01T21:48:37Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
