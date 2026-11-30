@@ -563,8 +563,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Vanilla Cashmere Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-11-29T15:19:34Z",
-        expiresAt: "2026-11-30T15:19:34Z",
+        observedAt: "2026-11-30T14:47:58Z",
+        expiresAt: "2026-12-01T14:47:58Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -1751,8 +1751,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Mediana Leave-in Conditioning Milk - 250ml",
       "250 ml",
       {
-        observedAt: "2026-11-29T15:19:33Z",
-        expiresAt: "2026-11-30T15:19:33Z",
+        observedAt: "2026-11-30T14:47:54Z",
+        expiresAt: "2026-12-01T14:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8608,8 +8608,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium Niacinamide Serum 12% Plus Zinc 2% 30ml",
       "1.0 fl oz / 30 mL",
       {
-        observedAt: "2026-11-29T15:19:34Z",
-        expiresAt: "2026-11-30T15:19:34Z",
+        observedAt: "2026-11-30T14:47:54Z",
+        expiresAt: "2026-12-01T14:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
