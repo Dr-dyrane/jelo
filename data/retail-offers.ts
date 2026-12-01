@@ -563,8 +563,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Vanilla Cashmere Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-11-30T14:47:58Z",
-        expiresAt: "2026-12-01T14:47:58Z",
+        observedAt: "2026-12-01T14:18:38Z",
+        expiresAt: "2026-12-02T14:18:38Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4255,8 +4255,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Mela B3 Dark Spot Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-11-30T14:17:58Z",
-        expiresAt: "2026-12-01T14:17:58Z",
+        observedAt: "2026-12-01T14:18:37Z",
+        expiresAt: "2026-12-02T14:18:37Z",
         stock: "out-of-stock",
         available: false,
         priceComparison: "exclude",
