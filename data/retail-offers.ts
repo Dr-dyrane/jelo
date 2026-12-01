@@ -2601,8 +2601,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Niacinamide Serum",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-11-30T08:47:51Z",
-        expiresAt: "2026-12-01T08:47:51Z",
+        observedAt: "2026-12-01T08:18:03Z",
+        expiresAt: "2026-12-02T08:18:03Z",
         sellerName: "luxury skincare",
         available: true,
         stock: "in-stock",
@@ -4574,8 +4574,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Oil Control Sun Gel-Cream Dry Touch SPF50+ 50ml",
       "50 ml",
       {
-        observedAt: "2026-11-30T08:47:53Z",
-        expiresAt: "2026-12-01T08:47:53Z",
+        observedAt: "2026-12-01T08:18:06Z",
+        expiresAt: "2026-12-02T08:18:06Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -7771,8 +7771,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Panoxyl Creamy Acne Wash 4% Benzoyl Peroxide 6.0O",
       "170 g",
       {
-        observedAt: "2026-11-30T08:47:53Z",
-        expiresAt: "2026-12-01T08:47:53Z",
+        observedAt: "2026-12-01T08:18:06Z",
+        expiresAt: "2026-12-02T08:18:06Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -8920,8 +8920,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS MELA-PRO Tranexamic Acid Sun Screen 100ml",
       "100 ml",
       {
-        observedAt: "2026-11-30T08:47:58Z",
-        expiresAt: "2026-12-01T08:47:58Z",
+        observedAt: "2026-12-01T08:18:06Z",
+        expiresAt: "2026-12-02T08:18:06Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
