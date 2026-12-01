@@ -1135,8 +1135,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Azelaic Acid 10 + Hyaluron Redness Soothing Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-11-30T09:49:33Z",
-        expiresAt: "2026-12-01T09:49:33Z",
+        observedAt: "2026-12-01T09:17:55Z",
+        expiresAt: "2026-12-02T09:17:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8297,8 +8297,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 232ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-11-30T09:49:33Z",
-        expiresAt: "2026-12-01T09:49:33Z",
+        observedAt: "2026-12-01T09:17:56Z",
+        expiresAt: "2026-12-02T09:17:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
