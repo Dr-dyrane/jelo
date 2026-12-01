@@ -2010,8 +2010,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Blemish Control Face Cleanser With 2% Salicylic Acid & Niacinamide Blemish-Prone Skin 236ml",
       "236 ml",
       {
-        observedAt: "2026-11-30T08:47:50Z",
-        expiresAt: "2026-12-01T08:47:50Z",
+        observedAt: "2026-12-01T07:47:51Z",
+        expiresAt: "2026-12-02T07:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5919,8 +5919,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Multipurpose Retinal Cream 0.05% (30ml)",
       "30 ml",
       {
-        observedAt: "2026-11-30T08:47:50Z",
-        expiresAt: "2026-12-01T08:47:50Z",
+        observedAt: "2026-12-01T07:47:53Z",
+        expiresAt: "2026-12-02T07:47:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
