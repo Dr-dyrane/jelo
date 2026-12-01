@@ -2557,8 +2557,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Niacinamide Serum; UPC 0810019610530",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-11-28T12:50:20Z",
-        expiresAt: "2026-11-29T12:50:20Z",
+        observedAt: "2026-12-01T15:49:18Z",
+        expiresAt: "2026-12-02T15:49:18Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
