@@ -472,8 +472,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Pink Champagne Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-11-30T13:48:38Z",
-        expiresAt: "2026-12-01T13:48:38Z",
+        observedAt: "2026-12-01T13:18:04Z",
+        expiresAt: "2026-12-02T13:18:04Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3548,8 +3548,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Garnier Vitamin C Brightening Day Cream 50ml",
       "50 ml",
       {
-        observedAt: "2026-11-30T13:48:37Z",
-        expiresAt: "2026-12-01T13:48:37Z",
+        observedAt: "2026-12-01T13:17:57Z",
+        expiresAt: "2026-12-02T13:17:57Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8327,8 +8327,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-oil Body Butter",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-11-30T13:48:37Z",
-        expiresAt: "2026-12-01T13:48:37Z",
+        observedAt: "2026-12-01T13:18:01Z",
+        expiresAt: "2026-12-02T13:18:01Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8949,8 +8949,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless MELA-PRO Tranexamic Acid Sunscreen 100ml",
       "100 ml",
       {
-        observedAt: "2026-11-30T13:48:38Z",
-        expiresAt: "2026-12-01T13:48:38Z",
+        observedAt: "2026-12-01T13:17:59Z",
+        expiresAt: "2026-12-02T13:17:59Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
