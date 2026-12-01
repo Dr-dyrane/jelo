@@ -5572,8 +5572,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Niacinamide + N-acetyl Glucosamine Serum - 30ml",
       "30 ml",
       {
-        observedAt: "2026-11-30T01:47:51Z",
-        expiresAt: "2026-12-01T01:47:51Z",
+        observedAt: "2026-12-01T00:48:35Z",
+        expiresAt: "2026-12-02T00:48:35Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
