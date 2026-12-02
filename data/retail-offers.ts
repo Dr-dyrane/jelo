@@ -455,8 +455,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "EOS Shea Better Coconut Waters Body Wash 473ml",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-11-29T21:47:49Z",
-        expiresAt: "2026-11-30T21:47:49Z",
+        observedAt: "2026-12-02T00:17:51Z",
+        expiresAt: "2026-12-03T00:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5572,8 +5572,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Niacinamide + N-acetyl Glucosamine Serum - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-01T00:48:35Z",
-        expiresAt: "2026-12-02T00:48:35Z",
+        observedAt: "2026-12-02T00:17:52Z",
+        expiresAt: "2026-12-03T00:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
