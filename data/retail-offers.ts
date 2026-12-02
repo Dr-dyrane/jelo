@@ -4423,8 +4423,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave Hydrating Facial Cleanser, Face wash for Normal to Dry skin 473ml (US Version)",
       "473 ml",
       {
-        observedAt: "2026-12-01T16:48:05Z",
-        expiresAt: "2026-12-02T16:48:05Z",
+        observedAt: "2026-12-02T16:17:51Z",
+        expiresAt: "2026-12-03T16:17:51Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
@@ -5528,8 +5528,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Niacinamide+N-Acetyl Glucosamine Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-01T16:48:12Z",
-        expiresAt: "2026-12-02T16:48:12Z",
+        observedAt: "2026-12-02T16:17:54Z",
+        expiresAt: "2026-12-03T16:17:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5767,8 +5767,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Collagen & Hydrating Serum With Ceramides - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-01T16:48:04Z",
-        expiresAt: "2026-12-02T16:48:04Z",
+        observedAt: "2026-12-02T16:17:51Z",
+        expiresAt: "2026-12-03T16:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5784,8 +5784,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash | 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-01T16:48:06Z",
-        expiresAt: "2026-12-02T16:48:06Z",
+        observedAt: "2026-12-02T16:17:52Z",
+        expiresAt: "2026-12-03T16:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
