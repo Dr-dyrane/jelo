@@ -2677,8 +2677,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Brightening Jelly Cleanser",
       "150 ml",
       {
-        observedAt: "2026-12-01T09:47:55Z",
-        expiresAt: "2026-12-02T09:47:55Z",
+        observedAt: "2026-12-02T09:17:54Z",
+        expiresAt: "2026-12-03T09:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -2907,8 +2907,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Acne Foaming Cream Cleanser 4% Benzoyl Peroxide",
       "150 ml / 5 fl oz",
       {
-        observedAt: "2026-12-01T09:48:07Z",
-        expiresAt: "2026-12-02T09:48:07Z",
+        observedAt: "2026-12-02T09:17:54Z",
+        expiresAt: "2026-12-03T09:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5315,8 +5315,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-Pro Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-01T09:47:51Z",
-        expiresAt: "2026-12-02T09:47:51Z",
+        observedAt: "2026-12-02T09:17:51Z",
+        expiresAt: "2026-12-03T09:17:51Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6157,8 +6157,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Soothe & Glow Niacinamide serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-01T09:47:50Z",
-        expiresAt: "2026-12-02T09:47:50Z",
+        observedAt: "2026-12-02T09:17:50Z",
+        expiresAt: "2026-12-03T09:17:50Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
