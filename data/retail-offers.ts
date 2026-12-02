@@ -1541,8 +1541,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Wonder Cream 50ml (Fragrance Free)",
       "50 ml",
       {
-        observedAt: "2026-12-01T16:47:51Z",
-        expiresAt: "2026-12-02T16:47:51Z",
+        observedAt: "2026-12-02T15:50:33Z",
+        expiresAt: "2026-12-03T15:50:33Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5439,8 +5439,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Hydra Glow Sun Protection Gel 60ml",
       "60 ml",
       {
-        observedAt: "2026-12-01T16:47:51Z",
-        expiresAt: "2026-12-02T16:47:51Z",
+        observedAt: "2026-12-02T15:50:28Z",
+        expiresAt: "2026-12-03T15:50:28Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6330,8 +6330,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Lotion with Turmeric and Vitamin C; GTIN 4897073186542",
       "500 ml",
       {
-        observedAt: "2026-12-01T16:47:52Z",
-        expiresAt: "2026-12-02T16:47:52Z",
+        observedAt: "2026-12-02T15:50:29Z",
+        expiresAt: "2026-12-03T15:50:29Z",
         inventoryQuantity: 3,
         stock: "in-stock",
         available: true,
@@ -7137,8 +7137,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Zero Cast Moisturizing Finish Sunscreen - 50ml",
       "50 ml",
       {
-        observedAt: "2026-11-30T17:17:51Z",
-        expiresAt: "2026-12-01T17:17:51Z",
+        observedAt: "2026-12-02T15:50:28Z",
+        expiresAt: "2026-12-03T15:50:28Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
