@@ -2799,8 +2799,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave Moisturizing Cream For Dry to very dry Skin 16 Oz",
       "454 g",
       {
-        observedAt: "2026-12-01T17:17:56Z",
-        expiresAt: "2026-12-02T17:17:56Z",
+        observedAt: "2026-12-02T16:47:52Z",
+        expiresAt: "2026-12-03T16:47:52Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -5964,8 +5964,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Multi Function Formula Snail Mucin Repair Serum For Face 100ml",
       "100 ml",
       {
-        observedAt: "2026-12-01T17:17:51Z",
-        expiresAt: "2026-12-02T17:17:51Z",
+        observedAt: "2026-12-02T16:47:50Z",
+        expiresAt: "2026-12-03T16:47:50Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6067,8 +6067,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum For Face (Oil Free) 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-01T17:17:51Z",
-        expiresAt: "2026-12-02T17:17:51Z",
+        observedAt: "2026-12-02T16:47:50Z",
+        expiresAt: "2026-12-03T16:47:50Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
