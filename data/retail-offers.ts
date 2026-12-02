@@ -1497,8 +1497,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Wonder Cream Fragrance Free",
       "50 ml",
       {
-        observedAt: "2026-12-01T05:18:00Z",
-        expiresAt: "2026-12-02T05:18:00Z",
+        observedAt: "2026-12-02T04:47:52Z",
+        expiresAt: "2026-12-03T04:47:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7952,8 +7952,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Gel Wash With Turmeric And Vitamin C 1000ml",
       "1000 ml",
       {
-        observedAt: "2026-12-01T05:17:58Z",
-        expiresAt: "2026-12-02T05:17:58Z",
+        observedAt: "2026-12-02T04:47:50Z",
+        expiresAt: "2026-12-03T04:47:50Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8966,8 +8966,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium Retinaldehyde Cream Serum 0.05% 50ml /1.7fl",
       "1.7 fl oz / 50 mL",
       {
-        observedAt: "2026-12-01T05:18:00Z",
-        expiresAt: "2026-12-02T05:18:00Z",
+        observedAt: "2026-12-02T04:47:51Z",
+        expiresAt: "2026-12-03T04:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
