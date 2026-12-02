@@ -5117,8 +5117,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Formula Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-01T04:47:50Z",
-        expiresAt: "2026-12-02T04:47:50Z",
+        observedAt: "2026-12-02T03:47:57Z",
+        expiresAt: "2026-12-03T03:47:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8265,8 +8265,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Energizer Mandelic Acid Body Wash 500ml",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2026-12-01T04:47:50Z",
-        expiresAt: "2026-12-02T04:47:50Z",
+        observedAt: "2026-12-02T03:47:57Z",
+        expiresAt: "2026-12-03T03:47:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8282,8 +8282,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 232ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-12-01T04:47:51Z",
-        expiresAt: "2026-12-02T04:47:51Z",
+        observedAt: "2026-12-02T03:47:58Z",
+        expiresAt: "2026-12-03T03:47:58Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
