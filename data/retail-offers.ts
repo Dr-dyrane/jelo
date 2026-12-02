@@ -2056,8 +2056,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Azelaic Acid Suspension 10%",
       "30 ml",
       {
-        observedAt: "2026-12-01T20:48:09Z",
-        expiresAt: "2026-12-02T20:48:09Z",
+        observedAt: "2026-12-02T20:17:55Z",
+        expiresAt: "2026-12-03T20:17:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2448,8 +2448,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Benton Honest Cleansing Foam; GTIN 8809540510251",
       "150 g",
       {
-        observedAt: "2026-12-01T20:48:10Z",
-        expiresAt: "2026-12-02T20:48:10Z",
+        observedAt: "2026-12-02T20:17:54Z",
+        expiresAt: "2026-12-03T20:17:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4393,8 +4393,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Hydrating Cleanser 473ml",
       "473 ml",
       {
-        observedAt: "2026-12-01T20:48:10Z",
-        expiresAt: "2026-12-02T20:48:10Z",
+        observedAt: "2026-12-02T20:17:53Z",
+        expiresAt: "2026-12-03T20:17:53Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -7696,8 +7696,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-control Azelaic Acid Cream - 50ml",
       "50 ml",
       {
-        observedAt: "2026-11-30T21:17:51Z",
-        expiresAt: "2026-12-01T21:17:51Z",
+        observedAt: "2026-12-02T20:17:51Z",
+        expiresAt: "2026-12-03T20:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
