@@ -5813,8 +5813,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash - 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-01T18:47:50Z",
-        expiresAt: "2026-12-02T18:47:50Z",
+        observedAt: "2026-12-02T17:47:57Z",
+        expiresAt: "2026-12-03T17:47:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6770,8 +6770,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "TRESemme Keratin Smooth Weightless Conditioner 828ml",
       "828 ml",
       {
-        observedAt: "2026-12-01T18:17:54Z",
-        expiresAt: "2026-12-02T18:17:54Z",
+        observedAt: "2026-12-02T17:48:00Z",
+        expiresAt: "2026-12-03T17:48:00Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -7166,8 +7166,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Zero cast Moisturizing Finish Sunscreen 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-01T17:48:02Z",
-        expiresAt: "2026-12-02T17:48:02Z",
+        observedAt: "2026-12-02T17:48:08Z",
+        expiresAt: "2026-12-03T17:48:08Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
