@@ -5421,8 +5421,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS MELA-PRO Rice & TXA Toner 200mL",
       "200 ml",
       {
-        observedAt: "2026-12-01T19:48:10Z",
-        expiresAt: "2026-12-02T19:48:10Z",
+        observedAt: "2026-12-02T21:47:51Z",
+        expiresAt: "2026-12-03T21:47:51Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
