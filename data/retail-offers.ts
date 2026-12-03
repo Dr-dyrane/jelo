@@ -7953,8 +7953,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Gel Wash With Turmeric And Vitamin C 1000ml",
       "1000 ml",
       {
-        observedAt: "2026-12-02T04:47:50Z",
-        expiresAt: "2026-12-03T04:47:50Z",
+        observedAt: "2026-12-03T04:17:51Z",
+        expiresAt: "2026-12-04T04:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
