@@ -1135,8 +1135,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Azelaic Acid 10 + Hyaluron Redness Soothing Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-02T08:47:50Z",
-        expiresAt: "2026-12-03T08:47:50Z",
+        observedAt: "2026-12-03T08:18:27Z",
+        expiresAt: "2026-12-04T08:18:27Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8298,8 +8298,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 232ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-12-02T08:47:50Z",
-        expiresAt: "2026-12-03T08:47:50Z",
+        observedAt: "2026-12-03T08:18:27Z",
+        expiresAt: "2026-12-04T08:18:27Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8921,8 +8921,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS MELA-PRO Tranexamic Acid Sun Screen 100ml",
       "100 ml",
       {
-        observedAt: "2026-12-02T07:48:38Z",
-        expiresAt: "2026-12-03T07:48:38Z",
+        observedAt: "2026-12-03T08:18:30Z",
+        expiresAt: "2026-12-04T08:18:30Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
