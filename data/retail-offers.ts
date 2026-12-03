@@ -578,8 +578,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "EOS Shea Better Vanilla Cashmere Body Wash 473ml",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-02T05:47:57Z",
-        expiresAt: "2026-12-03T05:47:57Z",
+        observedAt: "2026-12-03T05:18:45Z",
+        expiresAt: "2026-12-04T05:18:45Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -686,8 +686,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Perfector Salicylic Acid Skin Smoothing Body Wash",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2026-12-02T05:47:57Z",
-        expiresAt: "2026-12-03T05:47:57Z",
+        observedAt: "2026-12-03T05:18:45Z",
+        expiresAt: "2026-12-04T05:18:45Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7924,8 +7924,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Gel Wash 1000ml",
       "1000 ml",
       {
-        observedAt: "2026-12-02T05:47:57Z",
-        expiresAt: "2026-12-03T05:47:57Z",
+        observedAt: "2026-12-03T05:18:20Z",
+        expiresAt: "2026-12-04T05:18:20Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8313,8 +8313,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 7.7 fl oz / 232 ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-12-02T06:17:52Z",
-        expiresAt: "2026-12-03T06:17:52Z",
+        observedAt: "2026-12-03T05:18:46Z",
+        expiresAt: "2026-12-04T05:18:46Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
