@@ -6111,8 +6111,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-02T21:18:11Z",
-        expiresAt: "2026-12-03T21:18:11Z",
+        observedAt: "2026-12-03T20:47:52Z",
+        expiresAt: "2026-12-04T20:47:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6219,8 +6219,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Soothe Glow Niacinamide Serum - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-02T21:18:12Z",
-        expiresAt: "2026-12-03T21:18:12Z",
+        observedAt: "2026-12-03T20:47:54Z",
+        expiresAt: "2026-12-04T20:47:54Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
