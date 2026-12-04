@@ -2010,8 +2010,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Blemish Control Face Cleanser With 2% Salicylic Acid & Niacinamide Blemish-Prone Skin 236ml",
       "236 ml",
       {
-        observedAt: "2026-12-03T06:47:49Z",
-        expiresAt: "2026-12-04T06:47:49Z",
+        observedAt: "2026-12-04T05:47:57Z",
+        expiresAt: "2026-12-05T05:47:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8797,8 +8797,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Smoother Glycolic Acid Exfoliating Body Wash16.9 oz",
       "16.9 oz / 500 mL",
       {
-        observedAt: "2026-12-03T06:18:14Z",
-        expiresAt: "2026-12-04T06:18:14Z",
+        observedAt: "2026-12-04T05:47:56Z",
+        expiresAt: "2026-12-05T05:47:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
