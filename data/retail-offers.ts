@@ -563,8 +563,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Vanilla Cashmere Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-03T13:18:12Z",
-        expiresAt: "2026-12-04T13:18:12Z",
+        observedAt: "2026-12-04T12:51:56Z",
+        expiresAt: "2026-12-05T12:51:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
