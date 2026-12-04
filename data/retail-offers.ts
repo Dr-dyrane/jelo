@@ -2677,8 +2677,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Brightening Jelly Cleanser",
       "150 ml",
       {
-        observedAt: "2026-12-03T08:47:59Z",
-        expiresAt: "2026-12-04T08:47:59Z",
+        observedAt: "2026-12-04T08:17:54Z",
+        expiresAt: "2026-12-05T08:17:54Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -8921,8 +8921,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS MELA-PRO Tranexamic Acid Sun Screen 100ml",
       "100 ml",
       {
-        observedAt: "2026-12-03T08:18:30Z",
-        expiresAt: "2026-12-04T08:18:30Z",
+        observedAt: "2026-12-04T08:17:56Z",
+        expiresAt: "2026-12-05T08:17:56Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
