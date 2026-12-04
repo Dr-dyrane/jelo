@@ -4946,8 +4946,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Simple Kind To Skin Refreshing Facial Gel Wash - 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-03T00:18:35Z",
-        expiresAt: "2026-12-04T00:18:35Z",
+        observedAt: "2026-12-04T23:47:53Z",
+        expiresAt: "2026-12-05T23:47:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
