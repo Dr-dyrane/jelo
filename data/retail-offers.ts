@@ -7648,8 +7648,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Neutrogena Body Oil Light Sesame Formula - 250ml",
       "8.5 fl oz",
       {
-        observedAt: "2026-12-03T23:18:14Z",
-        expiresAt: "2026-12-04T23:18:14Z",
+        observedAt: "2026-12-04T22:47:56Z",
+        expiresAt: "2026-12-05T22:47:56Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
