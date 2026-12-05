@@ -5439,8 +5439,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Hydra Glow Sun Protection Gel 60ml",
       "60 ml",
       {
-        observedAt: "2026-12-04T14:50:23Z",
-        expiresAt: "2026-12-05T14:50:23Z",
+        observedAt: "2026-12-05T14:18:23Z",
+        expiresAt: "2026-12-06T14:18:23Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5528,8 +5528,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Niacinamide+N-Acetyl Glucosamine Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-04T14:50:28Z",
-        expiresAt: "2026-12-05T14:50:28Z",
+        observedAt: "2026-12-05T14:18:23Z",
+        expiresAt: "2026-12-06T14:18:23Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5784,8 +5784,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash | 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-04T14:50:23Z",
-        expiresAt: "2026-12-05T14:50:23Z",
+        observedAt: "2026-12-05T14:18:00Z",
+        expiresAt: "2026-12-06T14:18:00Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6331,8 +6331,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Lotion with Turmeric and Vitamin C; GTIN 4897073186542",
       "500 ml",
       {
-        observedAt: "2026-12-04T14:50:21Z",
-        expiresAt: "2026-12-05T14:50:21Z",
+        observedAt: "2026-12-05T14:17:57Z",
+        expiresAt: "2026-12-06T14:17:57Z",
         inventoryQuantity: 3,
         stock: "in-stock",
         available: true,
