@@ -133,8 +133,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Bright + Balance Body Gel Wash",
       "1000 ml",
       {
-        observedAt: "2026-12-04T18:18:36Z",
-        expiresAt: "2026-12-05T18:18:36Z",
+        observedAt: "2026-12-05T18:17:51Z",
+        expiresAt: "2026-12-06T18:17:51Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -195,8 +195,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Multi-Peptide Eye Cream",
       "0.5 fl oz / 15 ml",
       {
-        observedAt: "2026-12-04T18:18:36Z",
-        expiresAt: "2026-12-05T18:18:36Z",
+        observedAt: "2026-12-05T18:17:53Z",
+        expiresAt: "2026-12-06T18:17:53Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -7093,8 +7093,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "ANUA Zero Cast Moisturizing Finish Sunscreen",
       "50 ml",
       {
-        observedAt: "2026-12-04T18:18:38Z",
-        expiresAt: "2026-12-05T18:18:38Z",
+        observedAt: "2026-12-05T18:17:53Z",
+        expiresAt: "2026-12-06T18:17:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -9208,8 +9208,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium Retinol Complex cream 50ml",
       "1.7 fl oz / 50 mL",
       {
-        observedAt: "2026-12-04T18:18:38Z",
-        expiresAt: "2026-12-05T18:18:38Z",
+        observedAt: "2026-12-05T18:17:53Z",
+        expiresAt: "2026-12-06T18:17:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
