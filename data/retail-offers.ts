@@ -5767,8 +5767,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Collagen & Hydrating Serum With Ceramides - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-04T15:18:36Z",
-        expiresAt: "2026-12-05T15:18:36Z",
+        observedAt: "2026-12-05T14:47:51Z",
+        expiresAt: "2026-12-06T14:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7139,9 +7139,9 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "50 ml",
       {
         observedAt: "2026-12-04T15:18:36Z",
-        expiresAt: "2026-12-05T15:18:36Z",
-        stock: "in-stock",
-        available: true,
+        expiresAt: "2026-12-05T14:47:52Z",
+        stock: "unknown",
+        available: false,
         verificationMethod: "retailer_page",
       },
     ),
