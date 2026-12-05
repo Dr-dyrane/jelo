@@ -5330,8 +5330,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS -MELA-PRO Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-04T02:18:38Z",
-        expiresAt: "2026-12-05T02:18:38Z",
+        observedAt: "2026-12-05T01:47:56Z",
+        expiresAt: "2026-12-06T01:47:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8000,8 +8000,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Body Oil 100ml",
       "3.4 fl oz / 100 mL",
       {
-        observedAt: "2026-12-04T02:18:37Z",
-        expiresAt: "2026-12-05T02:18:37Z",
+        observedAt: "2026-12-05T01:47:51Z",
+        expiresAt: "2026-12-06T01:47:51Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
