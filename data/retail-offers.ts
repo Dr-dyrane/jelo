@@ -4888,8 +4888,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Simple Kind to Skin Refreshing Facial Gel Wash 150ML",
       "150 ml",
       {
-        observedAt: "2026-12-05T03:18:37Z",
-        expiresAt: "2026-12-06T03:18:37Z",
+        observedAt: "2026-12-06T02:48:53Z",
+        expiresAt: "2026-12-07T02:48:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7953,8 +7953,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Gel Wash With Turmeric And Vitamin C 1000ml",
       "1000 ml",
       {
-        observedAt: "2026-12-05T03:18:36Z",
-        expiresAt: "2026-12-06T03:18:36Z",
+        observedAt: "2026-12-06T02:48:51Z",
+        expiresAt: "2026-12-07T02:48:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
