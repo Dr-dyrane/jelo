@@ -2540,8 +2540,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-05T22:48:07Z",
-        expiresAt: "2026-12-06T22:48:07Z",
+        observedAt: "2026-12-06T22:47:57Z",
+        expiresAt: "2026-12-07T22:47:57Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -4946,8 +4946,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Simple Kind To Skin Refreshing Facial Gel Wash - 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-05T23:17:51Z",
-        expiresAt: "2026-12-06T23:17:51Z",
+        observedAt: "2026-12-06T22:47:56Z",
+        expiresAt: "2026-12-07T22:47:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
