@@ -1300,8 +1300,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "SOME BY MI AHA BHA PHA 30 Days Miracle Toner",
       "150 ml",
       {
-        observedAt: "2026-12-05T04:18:41Z",
-        expiresAt: "2026-12-06T04:18:41Z",
+        observedAt: "2026-12-06T03:47:54Z",
+        expiresAt: "2026-12-07T03:47:54Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -3595,8 +3595,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dove Calming Moisture 3% Body Wash 547ml",
       "18.5 fl oz / 547 ml",
       {
-        observedAt: "2026-12-05T04:18:42Z",
-        expiresAt: "2026-12-06T04:18:42Z",
+        observedAt: "2026-12-06T03:47:53Z",
+        expiresAt: "2026-12-07T03:47:53Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -4484,8 +4484,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave Hydrating Cleanser (16fl Oz/473ml)",
       "473 ml",
       {
-        observedAt: "2026-12-05T04:18:41Z",
-        expiresAt: "2026-12-06T04:18:41Z",
+        observedAt: "2026-12-06T03:47:53Z",
+        expiresAt: "2026-12-07T03:47:53Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -8984,8 +8984,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium Retinaldehyde Cream Serum 0.10% 50ml / 1.7fl",
       "1.7 fl oz / 50 mL",
       {
-        observedAt: "2026-12-05T04:18:38Z",
-        expiresAt: "2026-12-06T04:18:38Z",
+        observedAt: "2026-12-06T03:47:54Z",
+        expiresAt: "2026-12-07T03:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
