@@ -5813,8 +5813,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash - 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-06T15:20:30Z",
-        expiresAt: "2026-12-07T15:20:30Z",
+        observedAt: "2026-12-07T14:48:35Z",
+        expiresAt: "2026-12-08T14:48:35Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6771,8 +6771,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "TRESemme Keratin Smooth Weightless Conditioner 828ml",
       "828 ml",
       {
-        observedAt: "2026-12-06T15:20:35Z",
-        expiresAt: "2026-12-07T15:20:35Z",
+        observedAt: "2026-12-07T14:48:39Z",
+        expiresAt: "2026-12-08T14:48:39Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
