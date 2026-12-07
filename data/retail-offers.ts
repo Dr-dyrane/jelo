@@ -563,8 +563,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Vanilla Cashmere Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-06T11:49:47Z",
-        expiresAt: "2026-12-07T11:49:47Z",
+        observedAt: "2026-12-07T11:17:55Z",
+        expiresAt: "2026-12-08T11:17:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -1373,8 +1373,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Some By Mi Aha.Bha.Pha 30 Days Miracle Toner 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-06T11:50:09Z",
-        expiresAt: "2026-12-07T11:50:09Z",
+        observedAt: "2026-12-07T11:18:01Z",
+        expiresAt: "2026-12-08T11:18:01Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2313,8 +2313,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "COSRX Advanced Snail 92 All in One Cream — jar",
       "100 g / 3.52 oz",
       {
-        observedAt: "2026-12-06T11:50:07Z",
-        expiresAt: "2026-12-07T11:50:07Z",
+        observedAt: "2026-12-07T11:17:52Z",
+        expiresAt: "2026-12-08T11:17:52Z",
         available: true,
         stock: "in-stock",
         sellerName: "luxury skincare",
@@ -3887,8 +3887,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "AQUA RICH Hydrate + Protect Body Lotion (Ceramide) 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-06T11:50:09Z",
-        expiresAt: "2026-12-07T11:50:09Z",
+        observedAt: "2026-12-07T11:18:01Z",
+        expiresAt: "2026-12-08T11:18:01Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
