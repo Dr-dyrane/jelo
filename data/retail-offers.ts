@@ -3162,8 +3162,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Foaming Cleanser - 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-05T13:48:36Z",
-        expiresAt: "2026-12-06T13:48:36Z",
+        observedAt: "2026-12-07T12:48:37Z",
+        expiresAt: "2026-12-08T12:48:37Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
