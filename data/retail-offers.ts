@@ -5919,8 +5919,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Multipurpose Retinal Cream 0.05% (30ml)",
       "30 ml",
       {
-        observedAt: "2026-12-06T05:17:55Z",
-        expiresAt: "2026-12-07T05:17:55Z",
+        observedAt: "2026-12-08T07:17:51Z",
+        expiresAt: "2026-12-09T07:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
