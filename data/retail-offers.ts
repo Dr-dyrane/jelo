@@ -563,8 +563,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Vanilla Cashmere Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-07T11:17:55Z",
-        expiresAt: "2026-12-08T11:17:55Z",
+        observedAt: "2026-12-08T10:47:52Z",
+        expiresAt: "2026-12-09T10:47:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -1373,8 +1373,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Some By Mi Aha.Bha.Pha 30 Days Miracle Toner 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-07T11:18:01Z",
-        expiresAt: "2026-12-08T11:18:01Z",
+        observedAt: "2026-12-08T10:47:55Z",
+        expiresAt: "2026-12-09T10:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3887,8 +3887,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "AQUA RICH Hydrate + Protect Body Lotion (Ceramide) 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-07T11:18:01Z",
-        expiresAt: "2026-12-08T11:18:01Z",
+        observedAt: "2026-12-08T10:47:55Z",
+        expiresAt: "2026-12-09T10:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
