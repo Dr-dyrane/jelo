@@ -6111,8 +6111,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-07T18:47:51Z",
-        expiresAt: "2026-12-08T18:47:51Z",
+        observedAt: "2026-12-08T18:17:51Z",
+        expiresAt: "2026-12-09T18:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
