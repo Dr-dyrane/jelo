@@ -4148,8 +4148,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe PM Facial Moisturising Lotion 52ml",
       "52 ml",
       {
-        observedAt: "2026-12-07T03:19:16Z",
-        expiresAt: "2026-12-08T03:19:16Z",
+        observedAt: "2026-12-08T02:47:55Z",
+        expiresAt: "2026-12-09T02:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
