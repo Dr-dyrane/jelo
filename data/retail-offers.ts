@@ -3408,8 +3408,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Blemish Gel Face Moisturiser 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-08T19:17:56Z",
-        expiresAt: "2026-12-09T19:17:56Z",
+        observedAt: "2026-12-09T18:20:47Z",
+        expiresAt: "2026-12-10T18:20:47Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7603,8 +7603,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Neutrogena Moisturizing Body Oil, Light Sesame Formula Original | 8.5 fl oz",
       "8.5 fl oz",
       {
-        observedAt: "2026-12-08T19:17:56Z",
-        expiresAt: "2026-12-09T19:17:56Z",
+        observedAt: "2026-12-09T18:20:45Z",
+        expiresAt: "2026-12-10T18:20:45Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
