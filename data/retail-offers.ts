@@ -7108,8 +7108,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Zero Cast Moisturizing Finish Sunscreen 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-08T07:47:59Z",
-        expiresAt: "2026-12-09T07:47:59Z",
+        observedAt: "2026-12-09T07:47:52Z",
+        expiresAt: "2026-12-10T07:47:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
