@@ -1300,8 +1300,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "SOME BY MI AHA BHA PHA 30 Days Miracle Toner",
       "150 ml",
       {
-        observedAt: "2026-12-09T01:47:57Z",
-        expiresAt: "2026-12-10T01:47:57Z",
+        observedAt: "2026-12-10T01:17:52Z",
+        expiresAt: "2026-12-11T01:17:52Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -3980,8 +3980,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Skin By Zaron Vitamin C Brightening and Moisturizing Body Lotion 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-09T01:47:58Z",
-        expiresAt: "2026-12-10T01:47:58Z",
+        observedAt: "2026-12-10T01:17:53Z",
+        expiresAt: "2026-12-11T01:17:53Z",
         stock: "in-stock",
         available: true,
         inventoryQuantity: 10,
