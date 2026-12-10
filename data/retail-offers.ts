@@ -4663,8 +4663,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Urea Repair Plus 10% Urea Lotion 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-09T05:17:51Z",
-        expiresAt: "2026-12-10T05:17:51Z",
+        observedAt: "2026-12-10T04:18:54Z",
+        expiresAt: "2026-12-11T04:18:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6452,8 +6452,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Hydrating Gentle Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-09T05:17:53Z",
-        expiresAt: "2026-12-10T05:17:53Z",
+        observedAt: "2026-12-10T04:18:56Z",
+        expiresAt: "2026-12-11T04:18:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
