@@ -5360,8 +5360,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-Pro Rice & TXA Toner - 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-09T17:18:06Z",
-        expiresAt: "2026-12-10T17:18:06Z",
+        observedAt: "2026-12-10T16:49:45Z",
+        expiresAt: "2026-12-11T16:49:45Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
@@ -6111,8 +6111,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-09T17:47:49Z",
-        expiresAt: "2026-12-10T17:47:49Z",
+        observedAt: "2026-12-10T16:49:46Z",
+        expiresAt: "2026-12-11T16:49:46Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6219,8 +6219,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Soothe Glow Niacinamide Serum - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-09T17:47:50Z",
-        expiresAt: "2026-12-10T17:47:50Z",
+        observedAt: "2026-12-10T16:49:48Z",
+        expiresAt: "2026-12-11T16:49:48Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
