@@ -5813,8 +5813,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash - 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-10T13:48:35Z",
-        expiresAt: "2026-12-11T13:48:35Z",
+        observedAt: "2026-12-11T13:17:55Z",
+        expiresAt: "2026-12-12T13:17:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7138,8 +7138,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Zero Cast Moisturizing Finish Sunscreen - 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-10T13:48:38Z",
-        expiresAt: "2026-12-11T13:48:38Z",
+        observedAt: "2026-12-11T13:17:51Z",
+        expiresAt: "2026-12-12T13:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
