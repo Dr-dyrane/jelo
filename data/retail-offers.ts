@@ -3842,8 +3842,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrate + Protect Body Lotion",
       "500 ml",
       {
-        observedAt: "2026-12-10T15:17:56Z",
-        expiresAt: "2026-12-11T15:17:56Z",
+        observedAt: "2026-12-11T14:52:03Z",
+        expiresAt: "2026-12-12T14:52:03Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -6559,8 +6559,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Olay Super Serum Body Wash, Normal Skin; GTIN 030772160350",
       "18.5 fl oz / 547 ml",
       {
-        observedAt: "2026-12-10T15:17:56Z",
-        expiresAt: "2026-12-11T15:17:56Z",
+        observedAt: "2026-12-11T14:52:03Z",
+        expiresAt: "2026-12-12T14:52:03Z",
         inventoryQuantity: 7,
         stock: "in-stock",
         available: true,
@@ -7862,8 +7862,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "AQUA RICH Bright + Glow Body Lotion (Licorice Mulberry Root Extract) 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-10T15:17:57Z",
-        expiresAt: "2026-12-11T15:17:57Z",
+        observedAt: "2026-12-11T14:52:03Z",
+        expiresAt: "2026-12-12T14:52:03Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
