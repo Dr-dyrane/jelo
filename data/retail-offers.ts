@@ -4545,8 +4545,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Oil Control Sun Gel-Cream Dry Touch SPF50+ 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-10T14:50:09Z",
-        expiresAt: "2026-12-11T14:50:09Z",
+        observedAt: "2026-12-11T14:17:58Z",
+        expiresAt: "2026-12-12T14:17:58Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -7696,8 +7696,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-control Azelaic Acid Cream - 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-10T14:50:07Z",
-        expiresAt: "2026-12-11T14:50:07Z",
+        observedAt: "2026-12-11T14:17:57Z",
+        expiresAt: "2026-12-12T14:17:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8393,8 +8393,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Hydrating Body Wash 16.9 oz",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2026-12-10T14:50:09Z",
-        expiresAt: "2026-12-11T14:50:09Z",
+        observedAt: "2026-12-11T14:17:57Z",
+        expiresAt: "2026-12-12T14:17:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
