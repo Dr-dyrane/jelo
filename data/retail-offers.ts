@@ -1558,8 +1558,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Bright + Clear Face Cream",
       "75 ml",
       {
-        observedAt: "2026-12-10T12:47:51Z",
-        expiresAt: "2026-12-11T12:47:51Z",
+        observedAt: "2026-12-11T12:17:52Z",
+        expiresAt: "2026-12-12T12:17:52Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -2799,8 +2799,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave Moisturizing Cream For Dry to very dry Skin 16 Oz",
       "454 g",
       {
-        observedAt: "2026-12-10T12:47:51Z",
-        expiresAt: "2026-12-11T12:47:51Z",
+        observedAt: "2026-12-11T12:17:54Z",
+        expiresAt: "2026-12-12T12:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5964,8 +5964,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Multi Function Formula Snail Mucin Repair Serum For Face 100ml",
       "100 ml",
       {
-        observedAt: "2026-12-10T12:47:50Z",
-        expiresAt: "2026-12-11T12:47:50Z",
+        observedAt: "2026-12-11T12:17:55Z",
+        expiresAt: "2026-12-12T12:17:55Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6067,8 +6067,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum For Face (Oil Free) 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-10T12:47:50Z",
-        expiresAt: "2026-12-11T12:47:50Z",
+        observedAt: "2026-12-11T12:17:54Z",
+        expiresAt: "2026-12-12T12:17:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
