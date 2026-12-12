@@ -3857,8 +3857,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrate + Protect Body Lotion 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-11T12:47:59Z",
-        expiresAt: "2026-12-12T12:47:59Z",
+        observedAt: "2026-12-12T12:18:11Z",
+        expiresAt: "2026-12-13T12:18:11Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5497,8 +5497,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Hydra Glow Sun Protection Gel Spf 50+ Pa+++ - 60ml",
       "60 ml",
       {
-        observedAt: "2026-12-11T12:48:08Z",
-        expiresAt: "2026-12-12T12:48:08Z",
+        observedAt: "2026-12-12T12:17:58Z",
+        expiresAt: "2026-12-13T12:17:58Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5813,8 +5813,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash - 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-11T13:17:55Z",
-        expiresAt: "2026-12-12T13:17:55Z",
+        observedAt: "2026-12-12T12:18:07Z",
+        expiresAt: "2026-12-13T12:18:07Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7138,8 +7138,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Zero Cast Moisturizing Finish Sunscreen - 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-11T13:17:51Z",
-        expiresAt: "2026-12-12T13:17:51Z",
+        observedAt: "2026-12-12T12:17:59Z",
+        expiresAt: "2026-12-13T12:17:59Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
