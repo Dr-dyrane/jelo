@@ -1391,8 +1391,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "30 ml",
       {
         available: true,
-        observedAt: "2026-12-11T18:49:02Z",
-        expiresAt: "2026-12-12T18:49:02Z",
+        observedAt: "2026-12-12T18:17:53Z",
+        expiresAt: "2026-12-13T18:17:53Z",
         stock: "in-stock",
         verificationMethod: "retailer_page",
       },
