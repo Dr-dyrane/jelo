@@ -4332,8 +4332,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La roche Posay Vitamin c Gel Moussant Purifying Cleanser 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-12T21:47:52Z",
-        expiresAt: "2026-12-13T21:47:52Z",
+        observedAt: "2026-12-13T20:47:58Z",
+        expiresAt: "2026-12-14T20:47:58Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -4347,8 +4347,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La roche Posay Vitamin c Gel Moussant Purifying Cleanser 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-12T21:47:50Z",
-        expiresAt: "2026-12-13T21:47:50Z",
+        observedAt: "2026-12-13T20:47:55Z",
+        expiresAt: "2026-12-14T20:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8266,8 +8266,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Energizer Mandelic Acid Body Wash 500ml",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2026-12-12T21:47:51Z",
-        expiresAt: "2026-12-13T21:47:51Z",
+        observedAt: "2026-12-13T20:47:57Z",
+        expiresAt: "2026-12-14T20:47:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8283,8 +8283,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 232ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-12-12T21:47:52Z",
-        expiresAt: "2026-12-13T21:47:52Z",
+        observedAt: "2026-12-13T20:47:56Z",
+        expiresAt: "2026-12-14T20:47:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
