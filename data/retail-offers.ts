@@ -1180,8 +1180,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cosrx Salicylic acid Daily Gentle Cleanser 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-12T17:18:35Z",
-        expiresAt: "2026-12-13T17:18:35Z",
+        observedAt: "2026-12-13T16:48:00Z",
+        expiresAt: "2026-12-14T16:48:00Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3532,8 +3532,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "GARNIER Vitamin C (Brightening) Day Cream 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-12T17:18:34Z",
-        expiresAt: "2026-12-13T17:18:34Z",
+        observedAt: "2026-12-13T16:48:01Z",
+        expiresAt: "2026-12-14T16:48:01Z",
         available: true,
         stock: "in-stock",
         priceComparison: "exclude",
@@ -6542,8 +6542,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "De La Cruz Maximum Strength Acne Treatment Ointment 2.6Oz",
       "2.6 oz / 73.7 g",
       {
-        observedAt: "2026-12-12T17:18:35Z",
-        expiresAt: "2026-12-13T17:18:35Z",
+        observedAt: "2026-12-13T16:48:01Z",
+        expiresAt: "2026-12-14T16:48:01Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
