@@ -3240,8 +3240,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FACEFACTS CERAMIDE Oil Control Foaming Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-12T10:48:07Z",
-        expiresAt: "2026-12-13T10:48:07Z",
+        observedAt: "2026-12-13T10:18:06Z",
+        expiresAt: "2026-12-14T10:18:06Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5528,8 +5528,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Niacinamide+N-Acetyl Glucosamine Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-12T10:48:00Z",
-        expiresAt: "2026-12-13T10:48:00Z",
+        observedAt: "2026-12-13T10:17:52Z",
+        expiresAt: "2026-12-14T10:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5767,8 +5767,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Collagen & Hydrating Serum With Ceramides - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-11T11:18:06Z",
-        expiresAt: "2026-12-12T11:18:06Z",
+        observedAt: "2026-12-13T10:17:52Z",
+        expiresAt: "2026-12-14T10:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7892,8 +7892,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "AQUA RICH Bright + Glow Body Lotion (Licorice Mulberry Root Extract) 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-12T10:48:08Z",
-        expiresAt: "2026-12-13T10:48:08Z",
+        observedAt: "2026-12-13T10:17:58Z",
+        expiresAt: "2026-12-14T10:17:58Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
