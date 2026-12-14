@@ -5117,8 +5117,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Formula Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-13T21:47:50Z",
-        expiresAt: "2026-12-14T21:47:50Z",
+        observedAt: "2026-12-14T20:48:35Z",
+        expiresAt: "2026-12-15T20:48:35Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
