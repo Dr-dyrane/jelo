@@ -3580,8 +3580,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "DOVE CALMING MOISTURE 3% Body Wash 547ml",
       "18.5 fl oz / 547 ml",
       {
-        observedAt: "2026-12-13T16:18:54Z",
-        expiresAt: "2026-12-14T16:18:54Z",
+        observedAt: "2026-12-14T16:18:05Z",
+        expiresAt: "2026-12-15T16:18:05Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
