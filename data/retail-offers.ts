@@ -2480,8 +2480,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum; UPC 0810019610462",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-13T07:17:55Z",
-        expiresAt: "2026-12-14T07:17:55Z",
+        observedAt: "2026-12-14T06:17:56Z",
+        expiresAt: "2026-12-15T06:17:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
