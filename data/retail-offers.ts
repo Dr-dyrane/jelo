@@ -3071,8 +3071,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Foaming Cleanser",
       "400 ml",
       {
-        observedAt: "2026-12-13T09:17:59Z",
-        expiresAt: "2026-12-14T09:17:59Z",
+        observedAt: "2026-12-14T08:47:55Z",
+        expiresAt: "2026-12-15T08:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3225,8 +3225,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Oil Control Foaming Cleanser",
       "400 ml",
       {
-        observedAt: "2026-12-13T09:17:59Z",
-        expiresAt: "2026-12-14T09:17:59Z",
+        observedAt: "2026-12-14T08:47:55Z",
+        expiresAt: "2026-12-15T08:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3425,8 +3425,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Body Lotion",
       "400 ml",
       {
-        observedAt: "2026-12-13T09:17:59Z",
-        expiresAt: "2026-12-14T09:17:59Z",
+        observedAt: "2026-12-14T08:47:54Z",
+        expiresAt: "2026-12-15T08:47:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -7573,8 +7573,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NEUTROGENA Light Sesame Formula Body Oil 8.5 oz 250ml",
       "8.5 fl oz",
       {
-        observedAt: "2026-12-13T09:17:59Z",
-        expiresAt: "2026-12-14T09:17:59Z",
+        observedAt: "2026-12-14T08:47:54Z",
+        expiresAt: "2026-12-15T08:47:54Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
