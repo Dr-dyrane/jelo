@@ -1828,8 +1828,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "547 ml / 18.5 fl oz",
       {
         available: false,
-        observedAt: "2026-12-13T06:17:59Z",
-        expiresAt: "2026-12-14T06:17:59Z",
+        observedAt: "2026-12-14T05:18:54Z",
+        expiresAt: "2026-12-15T05:18:54Z",
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
       },
@@ -3673,8 +3673,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dove Skin Replenish 2% Body Wash",
       "547 ml",
       {
-        observedAt: "2026-12-13T06:17:59Z",
-        expiresAt: "2026-12-14T06:17:59Z",
+        observedAt: "2026-12-14T05:18:44Z",
+        expiresAt: "2026-12-15T05:18:44Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -4797,8 +4797,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nivea Perfect & Radiant Body lotion | 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-13T06:17:58Z",
-        expiresAt: "2026-12-14T06:17:58Z",
+        observedAt: "2026-12-14T05:18:43Z",
+        expiresAt: "2026-12-15T05:18:43Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6940,8 +6940,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Beauty Formulas Glowing Serum 2% Vitamin C",
       "30 ml",
       {
-        observedAt: "2026-12-13T06:17:57Z",
-        expiresAt: "2026-12-14T06:17:57Z",
+        observedAt: "2026-12-14T05:18:52Z",
+        expiresAt: "2026-12-15T05:18:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
