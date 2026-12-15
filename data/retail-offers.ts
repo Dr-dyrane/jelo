@@ -4663,8 +4663,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Urea Repair Plus 10% Urea Lotion 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-14T02:17:52Z",
-        expiresAt: "2026-12-15T02:17:52Z",
+        observedAt: "2026-12-15T01:48:15Z",
+        expiresAt: "2026-12-16T01:48:15Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5315,8 +5315,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-Pro Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-14T02:17:51Z",
-        expiresAt: "2026-12-15T02:17:51Z",
+        observedAt: "2026-12-15T01:48:04Z",
+        expiresAt: "2026-12-16T01:48:04Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6452,8 +6452,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Hydrating Gentle Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-14T02:17:52Z",
-        expiresAt: "2026-12-15T02:17:52Z",
+        observedAt: "2026-12-15T01:48:18Z",
+        expiresAt: "2026-12-16T01:48:18Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -7681,8 +7681,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-Control Azelaic Acid Cream 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-14T02:17:51Z",
-        expiresAt: "2026-12-15T02:17:51Z",
+        observedAt: "2026-12-15T01:48:02Z",
+        expiresAt: "2026-12-16T01:48:02Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
