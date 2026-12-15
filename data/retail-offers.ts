@@ -3842,8 +3842,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrate + Protect Body Lotion",
       "500 ml",
       {
-        observedAt: "2026-12-14T13:18:02Z",
-        expiresAt: "2026-12-15T13:18:02Z",
+        observedAt: "2026-12-15T12:47:54Z",
+        expiresAt: "2026-12-16T12:47:54Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -4545,8 +4545,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Oil Control Sun Gel-Cream Dry Touch SPF50+ 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-14T13:17:55Z",
-        expiresAt: "2026-12-15T13:17:55Z",
+        observedAt: "2026-12-15T12:47:54Z",
+        expiresAt: "2026-12-16T12:47:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6559,8 +6559,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Olay Super Serum Body Wash, Normal Skin; GTIN 030772160350",
       "18.5 fl oz / 547 ml",
       {
-        observedAt: "2026-12-14T13:17:54Z",
-        expiresAt: "2026-12-15T13:17:54Z",
+        observedAt: "2026-12-15T12:47:54Z",
+        expiresAt: "2026-12-16T12:47:54Z",
         inventoryQuantity: 7,
         stock: "in-stock",
         available: true,
@@ -7862,8 +7862,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "AQUA RICH Bright + Glow Body Lotion (Licorice Mulberry Root Extract) 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-14T13:17:54Z",
-        expiresAt: "2026-12-15T13:17:54Z",
+        observedAt: "2026-12-15T12:47:54Z",
+        expiresAt: "2026-12-16T12:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
