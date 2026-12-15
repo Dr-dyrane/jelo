@@ -686,8 +686,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Perfector Salicylic Acid Skin Smoothing Body Wash",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2026-12-14T22:17:53Z",
-        expiresAt: "2026-12-15T22:17:53Z",
+        observedAt: "2026-12-15T21:48:34Z",
+        expiresAt: "2026-12-16T21:48:34Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
