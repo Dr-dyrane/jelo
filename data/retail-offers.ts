@@ -2056,8 +2056,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Azelaic Acid Suspension 10%",
       "30 ml",
       {
-        observedAt: "2026-12-15T13:47:58Z",
-        expiresAt: "2026-12-16T13:47:58Z",
+        observedAt: "2026-12-16T13:18:03Z",
+        expiresAt: "2026-12-17T13:18:03Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
