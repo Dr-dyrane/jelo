@@ -150,8 +150,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dew-Glow Moisturizer SPF 50",
       "1.7 fl oz / 50 ml",
       {
-        observedAt: "2026-12-15T08:48:15Z",
-        expiresAt: "2026-12-16T08:48:15Z",
+        observedAt: "2026-12-16T08:17:52Z",
+        expiresAt: "2026-12-17T08:17:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5439,8 +5439,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Hydra Glow Sun Protection Gel 60ml",
       "60 ml",
       {
-        observedAt: "2026-12-15T08:48:14Z",
-        expiresAt: "2026-12-16T08:48:14Z",
+        observedAt: "2026-12-16T08:17:52Z",
+        expiresAt: "2026-12-17T08:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6331,8 +6331,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Lotion with Turmeric and Vitamin C; GTIN 4897073186542",
       "500 ml",
       {
-        observedAt: "2026-12-15T08:48:15Z",
-        expiresAt: "2026-12-16T08:48:15Z",
+        observedAt: "2026-12-16T08:17:57Z",
+        expiresAt: "2026-12-17T08:17:57Z",
         inventoryQuantity: 3,
         stock: "in-stock",
         available: true,
