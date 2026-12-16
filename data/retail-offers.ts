@@ -5390,8 +5390,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-pro Rice & Txa Toner - 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-15T14:18:04Z",
-        expiresAt: "2026-12-16T14:18:04Z",
+        observedAt: "2026-12-16T13:47:51Z",
+        expiresAt: "2026-12-17T13:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7093,8 +7093,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "ANUA Zero Cast Moisturizing Finish Sunscreen",
       "50 ml",
       {
-        observedAt: "2026-12-15T14:17:58Z",
-        expiresAt: "2026-12-16T14:17:58Z",
+        observedAt: "2026-12-16T13:47:51Z",
+        expiresAt: "2026-12-17T13:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
