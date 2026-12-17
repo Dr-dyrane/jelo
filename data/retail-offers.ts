@@ -2480,8 +2480,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum; UPC 0810019610462",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-16T05:21:00Z",
-        expiresAt: "2026-12-17T05:21:00Z",
+        observedAt: "2026-12-17T04:48:33Z",
+        expiresAt: "2026-12-18T04:48:33Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6818,8 +6818,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "The Ordinary Glycolic Acid 7% Exfoliating Toner; GTIN 769915234060",
       "240 ml",
       {
-        observedAt: "2026-12-16T05:47:55Z",
-        expiresAt: "2026-12-17T05:47:55Z",
+        observedAt: "2026-12-17T04:48:38Z",
+        expiresAt: "2026-12-18T04:48:38Z",
         verificationMethod: "retailer_page",
         available: true,
         stock: "in-stock",
