@@ -195,8 +195,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Multi-Peptide Eye Cream",
       "0.5 fl oz / 15 ml",
       {
-        observedAt: "2026-12-16T12:47:57Z",
-        expiresAt: "2026-12-17T12:47:57Z",
+        observedAt: "2026-12-17T12:47:52Z",
+        expiresAt: "2026-12-18T12:47:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -2056,8 +2056,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Azelaic Acid Suspension 10%",
       "30 ml",
       {
-        observedAt: "2026-12-16T13:18:03Z",
-        expiresAt: "2026-12-17T13:18:03Z",
+        observedAt: "2026-12-17T12:48:02Z",
+        expiresAt: "2026-12-18T12:48:02Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2176,8 +2176,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cosrx - Advanced Snail 96 Mucin Power Essence - 100ml",
       "100 ml",
       {
-        observedAt: "2026-12-16T12:47:52Z",
-        expiresAt: "2026-12-17T12:47:52Z",
+        observedAt: "2026-12-17T12:48:03Z",
+        expiresAt: "2026-12-18T12:48:03Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
