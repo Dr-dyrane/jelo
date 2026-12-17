@@ -1828,8 +1828,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "547 ml / 18.5 fl oz",
       {
         available: false,
-        observedAt: "2026-12-16T04:17:55Z",
-        expiresAt: "2026-12-17T04:17:55Z",
+        observedAt: "2026-12-17T03:48:39Z",
+        expiresAt: "2026-12-18T03:48:39Z",
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
       },
@@ -2071,8 +2071,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "The Ordinary Azelaic Acid Suspension 10% 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-16T04:47:49Z",
-        expiresAt: "2026-12-17T04:47:49Z",
+        observedAt: "2026-12-17T03:48:43Z",
+        expiresAt: "2026-12-18T03:48:43Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4513,8 +4513,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Hydrating Cleanser 473ml",
       "473 ml",
       {
-        observedAt: "2026-12-16T04:47:49Z",
-        expiresAt: "2026-12-17T04:47:49Z",
+        observedAt: "2026-12-17T03:48:35Z",
+        expiresAt: "2026-12-18T03:48:35Z",
         stock: "out-of-stock",
         available: false,
         priceComparison: "exclude",
@@ -7033,8 +7033,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Enhance Gel Cream Cleanser 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-16T04:47:53Z",
-        expiresAt: "2026-12-17T04:47:53Z",
+        observedAt: "2026-12-17T03:48:47Z",
+        expiresAt: "2026-12-18T03:48:47Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
