@@ -5784,8 +5784,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash | 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-16T07:47:59Z",
-        expiresAt: "2026-12-17T07:47:59Z",
+        observedAt: "2026-12-17T07:17:52Z",
+        expiresAt: "2026-12-18T07:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
