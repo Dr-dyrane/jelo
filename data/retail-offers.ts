@@ -3363,8 +3363,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Blemish Gel Moisturiser",
       "50 ml",
       {
-        observedAt: "2026-12-16T18:50:41Z",
-        expiresAt: "2026-12-17T18:50:41Z",
+        observedAt: "2026-12-17T18:17:53Z",
+        expiresAt: "2026-12-18T18:17:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5330,8 +5330,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS -MELA-PRO Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-16T18:50:44Z",
-        expiresAt: "2026-12-17T18:50:44Z",
+        observedAt: "2026-12-17T18:17:53Z",
+        expiresAt: "2026-12-18T18:17:53Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8000,8 +8000,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Body Oil 100ml",
       "3.4 fl oz / 100 mL",
       {
-        observedAt: "2026-12-16T18:50:39Z",
-        expiresAt: "2026-12-17T18:50:39Z",
+        observedAt: "2026-12-17T18:17:52Z",
+        expiresAt: "2026-12-18T18:17:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
