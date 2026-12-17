@@ -5390,8 +5390,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-pro Rice & Txa Toner - 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-16T13:47:51Z",
-        expiresAt: "2026-12-17T13:47:51Z",
+        observedAt: "2026-12-17T13:47:51Z",
+        expiresAt: "2026-12-18T13:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5646,8 +5646,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Azelaic Acid Serum - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-16T14:17:59Z",
-        expiresAt: "2026-12-17T14:17:59Z",
+        observedAt: "2026-12-17T13:47:51Z",
+        expiresAt: "2026-12-18T13:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7603,8 +7603,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Neutrogena Moisturizing Body Oil, Light Sesame Formula Original | 8.5 fl oz",
       "8.5 fl oz",
       {
-        observedAt: "2026-12-16T14:18:00Z",
-        expiresAt: "2026-12-17T14:18:00Z",
+        observedAt: "2026-12-17T13:47:56Z",
+        expiresAt: "2026-12-18T13:47:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
