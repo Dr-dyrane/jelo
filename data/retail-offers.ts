@@ -7553,8 +7553,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Abib Clear Spot Serum 7.325 Pump With Seamoss Extract - 30ml",
       "30 ml / 1.01 fl oz",
       {
-        observedAt: "2026-12-16T06:18:42Z",
-        expiresAt: "2026-12-17T06:18:42Z",
+        observedAt: "2026-12-18T05:51:33Z",
+        expiresAt: "2026-12-19T05:51:33Z",
         stock: "in-stock",
         available: true,
         sellerName: "Radiant ageless beauty hub",
