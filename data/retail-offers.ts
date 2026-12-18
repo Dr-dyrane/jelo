@@ -7924,8 +7924,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Gel Wash 1000ml",
       "1000 ml",
       {
-        observedAt: "2026-12-17T20:18:36Z",
-        expiresAt: "2026-12-18T20:18:36Z",
+        observedAt: "2026-12-18T19:50:02Z",
+        expiresAt: "2026-12-19T19:50:02Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
