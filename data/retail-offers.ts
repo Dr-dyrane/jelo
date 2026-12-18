@@ -4663,8 +4663,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Urea Repair Plus 10% Urea Lotion 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-17T00:47:50Z",
-        expiresAt: "2026-12-18T00:47:50Z",
+        observedAt: "2026-12-18T00:17:50Z",
+        expiresAt: "2026-12-19T00:17:50Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5315,8 +5315,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-Pro Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-17T00:47:51Z",
-        expiresAt: "2026-12-18T00:47:51Z",
+        observedAt: "2026-12-18T00:17:51Z",
+        expiresAt: "2026-12-19T00:17:51Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6452,8 +6452,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Hydrating Gentle Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-17T00:47:55Z",
-        expiresAt: "2026-12-18T00:47:55Z",
+        observedAt: "2026-12-18T00:17:52Z",
+        expiresAt: "2026-12-19T00:17:52Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
