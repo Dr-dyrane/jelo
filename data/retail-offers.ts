@@ -2401,8 +2401,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "PANOXYL Acne Foaming Wash Benzoyl Peroxide 10% - 156g",
       "156 g",
       {
-        observedAt: "2026-12-17T09:47:53Z",
-        expiresAt: "2026-12-18T09:47:53Z",
+        observedAt: "2026-12-18T09:18:01Z",
+        expiresAt: "2026-12-19T09:18:01Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5497,8 +5497,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Hydra Glow Sun Protection Gel Spf 50+ Pa+++ - 60ml",
       "60 ml",
       {
-        observedAt: "2026-12-17T09:47:51Z",
-        expiresAt: "2026-12-18T09:47:51Z",
+        observedAt: "2026-12-18T09:17:56Z",
+        expiresAt: "2026-12-19T09:17:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5813,8 +5813,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash - 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-16T10:17:55Z",
-        expiresAt: "2026-12-17T10:17:55Z",
+        observedAt: "2026-12-18T09:18:04Z",
+        expiresAt: "2026-12-19T09:18:04Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6849,8 +6849,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "The Ordinary Glycolic Acid 7% Exfoliating Toner; GTIN 769915234060",
       "240 ml",
       {
-        observedAt: "2026-12-17T09:47:54Z",
-        expiresAt: "2026-12-18T09:47:54Z",
+        observedAt: "2026-12-18T09:18:02Z",
+        expiresAt: "2026-12-19T09:18:02Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
