@@ -1573,8 +1573,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Bright + Clear Face Cream",
       "75 ml",
       {
-        observedAt: "2026-12-17T12:17:53Z",
-        expiresAt: "2026-12-18T12:17:53Z",
+        observedAt: "2026-12-18T11:17:56Z",
+        expiresAt: "2026-12-19T11:17:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5057,8 +5057,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Formula Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-17T12:17:53Z",
-        expiresAt: "2026-12-18T12:17:53Z",
+        observedAt: "2026-12-18T11:17:58Z",
+        expiresAt: "2026-12-19T11:17:58Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
