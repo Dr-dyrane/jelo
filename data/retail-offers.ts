@@ -4332,8 +4332,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La roche Posay Vitamin c Gel Moussant Purifying Cleanser 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-18T18:17:51Z",
-        expiresAt: "2026-12-19T18:17:51Z",
+        observedAt: "2026-12-19T17:17:58Z",
+        expiresAt: "2026-12-20T17:17:58Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -4347,8 +4347,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La roche Posay Vitamin c Gel Moussant Purifying Cleanser 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-18T18:17:50Z",
-        expiresAt: "2026-12-19T18:17:50Z",
+        observedAt: "2026-12-19T17:17:56Z",
+        expiresAt: "2026-12-20T17:17:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5117,8 +5117,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Formula Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-18T18:17:51Z",
-        expiresAt: "2026-12-19T18:17:51Z",
+        observedAt: "2026-12-19T17:17:57Z",
+        expiresAt: "2026-12-20T17:17:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8266,8 +8266,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Energizer Mandelic Acid Body Wash 500ml",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2026-12-18T18:17:51Z",
-        expiresAt: "2026-12-19T18:17:51Z",
+        observedAt: "2026-12-19T17:17:57Z",
+        expiresAt: "2026-12-20T17:17:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
