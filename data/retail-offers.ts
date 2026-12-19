@@ -2601,8 +2601,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Niacinamide Serum",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-18T23:17:57Z",
-        expiresAt: "2026-12-19T23:17:57Z",
+        observedAt: "2026-12-19T22:48:35Z",
+        expiresAt: "2026-12-20T22:48:35Z",
         sellerName: "luxury skincare",
         available: true,
         stock: "in-stock",
