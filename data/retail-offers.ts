@@ -4255,8 +4255,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Mela B3 Dark Spot Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-18T05:18:13Z",
-        expiresAt: "2026-12-19T05:18:13Z",
+        observedAt: "2026-12-19T05:17:58Z",
+        expiresAt: "2026-12-20T05:17:58Z",
         stock: "out-of-stock",
         available: false,
         priceComparison: "exclude",
@@ -7553,8 +7553,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Abib Clear Spot Serum 7.325 Pump With Seamoss Extract - 30ml",
       "30 ml / 1.01 fl oz",
       {
-        observedAt: "2026-12-18T05:51:33Z",
-        expiresAt: "2026-12-19T05:51:33Z",
+        observedAt: "2026-12-19T05:17:57Z",
+        expiresAt: "2026-12-20T05:17:57Z",
         stock: "in-stock",
         available: true,
         sellerName: "Radiant ageless beauty hub",
