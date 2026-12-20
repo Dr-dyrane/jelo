@@ -686,8 +686,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Perfector Salicylic Acid Skin Smoothing Body Wash",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2026-12-19T19:48:23Z",
-        expiresAt: "2026-12-20T19:48:23Z",
+        observedAt: "2026-12-20T19:17:49Z",
+        expiresAt: "2026-12-21T19:17:49Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7648,8 +7648,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Neutrogena Body Oil Light Sesame Formula - 250ml",
       "8.5 fl oz",
       {
-        observedAt: "2026-12-19T19:48:23Z",
-        expiresAt: "2026-12-20T19:48:23Z",
+        observedAt: "2026-12-20T19:17:50Z",
+        expiresAt: "2026-12-21T19:17:50Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
