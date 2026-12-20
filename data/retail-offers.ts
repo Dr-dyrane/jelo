@@ -3240,8 +3240,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FACEFACTS CERAMIDE Oil Control Foaming Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-19T06:19:06Z",
-        expiresAt: "2026-12-20T06:19:06Z",
+        observedAt: "2026-12-20T06:22:08Z",
+        expiresAt: "2026-12-21T06:22:08Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7892,8 +7892,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "AQUA RICH Bright + Glow Body Lotion (Licorice Mulberry Root Extract) 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-19T06:19:05Z",
-        expiresAt: "2026-12-20T06:19:05Z",
+        observedAt: "2026-12-20T06:22:06Z",
+        expiresAt: "2026-12-21T06:22:06Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
