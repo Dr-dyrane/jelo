@@ -71,8 +71,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Bright + Glow Body Gel Wash (Licorice Mulberry Root Extract)",
       "1000 ml",
       {
-        observedAt: "2026-12-19T08:18:00Z",
-        expiresAt: "2026-12-20T08:18:00Z",
+        observedAt: "2026-12-20T07:47:55Z",
+        expiresAt: "2026-12-21T07:47:55Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -3857,8 +3857,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrate + Protect Body Lotion 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-19T08:17:57Z",
-        expiresAt: "2026-12-20T08:17:57Z",
+        observedAt: "2026-12-20T07:47:51Z",
+        expiresAt: "2026-12-21T07:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5964,8 +5964,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Multi Function Formula Snail Mucin Repair Serum For Face 100ml",
       "100 ml",
       {
-        observedAt: "2026-12-19T08:17:57Z",
-        expiresAt: "2026-12-20T08:17:57Z",
+        observedAt: "2026-12-20T07:47:53Z",
+        expiresAt: "2026-12-21T07:47:53Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
