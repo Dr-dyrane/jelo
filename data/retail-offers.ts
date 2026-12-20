@@ -967,8 +967,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Medik8 Crystal Retinal 6 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-19T21:17:54Z",
-        expiresAt: "2026-12-20T21:17:54Z",
+        observedAt: "2026-12-20T20:47:58Z",
+        expiresAt: "2026-12-21T20:47:58Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -1135,8 +1135,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Azelaic Acid 10 + Hyaluron Redness Soothing Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-19T21:17:51Z",
-        expiresAt: "2026-12-20T21:17:51Z",
+        observedAt: "2026-12-20T20:47:56Z",
+        expiresAt: "2026-12-21T20:47:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6204,8 +6204,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Soothe + Glow Niacinamide Serum - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-19T21:17:53Z",
-        expiresAt: "2026-12-20T21:17:53Z",
+        observedAt: "2026-12-20T20:47:58Z",
+        expiresAt: "2026-12-21T20:47:58Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
