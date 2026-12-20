@@ -6219,8 +6219,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Soothe Glow Niacinamide Serum - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-19T18:17:50Z",
-        expiresAt: "2026-12-20T18:17:50Z",
+        observedAt: "2026-12-20T17:47:51Z",
+        expiresAt: "2026-12-21T17:47:51Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
