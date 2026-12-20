@@ -1558,8 +1558,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Bright + Clear Face Cream",
       "75 ml",
       {
-        observedAt: "2026-12-19T08:17:52Z",
-        expiresAt: "2026-12-20T08:17:52Z",
+        observedAt: "2026-12-20T07:17:57Z",
+        expiresAt: "2026-12-21T07:17:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2799,8 +2799,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave Moisturizing Cream For Dry to very dry Skin 16 Oz",
       "454 g",
       {
-        observedAt: "2026-12-19T08:17:52Z",
-        expiresAt: "2026-12-20T08:17:52Z",
+        observedAt: "2026-12-20T07:18:00Z",
+        expiresAt: "2026-12-21T07:18:00Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6067,8 +6067,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum For Face (Oil Free) 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-19T08:17:52Z",
-        expiresAt: "2026-12-20T08:17:52Z",
+        observedAt: "2026-12-20T07:17:59Z",
+        expiresAt: "2026-12-21T07:17:59Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
