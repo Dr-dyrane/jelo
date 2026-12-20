@@ -487,8 +487,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Pink Champagne Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-19T14:48:04Z",
-        expiresAt: "2026-12-20T14:48:04Z",
+        observedAt: "2026-12-20T14:48:10Z",
+        expiresAt: "2026-12-21T14:48:10Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -1032,8 +1032,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Azelaic Acid 10% Hyaluron Redness Soothing Serum",
       "30 ml",
       {
-        observedAt: "2026-12-19T14:48:04Z",
-        expiresAt: "2026-12-20T14:48:04Z",
+        observedAt: "2026-12-20T14:48:02Z",
+        expiresAt: "2026-12-21T14:48:02Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
