@@ -2601,8 +2601,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Niacinamide Serum",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-19T22:48:35Z",
-        expiresAt: "2026-12-20T22:48:35Z",
+        observedAt: "2026-12-20T22:18:36Z",
+        expiresAt: "2026-12-21T22:18:36Z",
         sellerName: "luxury skincare",
         available: true,
         stock: "in-stock",
@@ -5315,8 +5315,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-Pro Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-19T22:18:49Z",
-        expiresAt: "2026-12-20T22:18:49Z",
+        observedAt: "2026-12-20T22:18:35Z",
+        expiresAt: "2026-12-21T22:18:35Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
