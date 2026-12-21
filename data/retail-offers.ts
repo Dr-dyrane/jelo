@@ -3314,8 +3314,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Oil Control Foaming Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-20T21:47:50Z",
-        expiresAt: "2026-12-21T21:47:50Z",
+        observedAt: "2026-12-21T20:48:35Z",
+        expiresAt: "2026-12-22T20:48:35Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8298,8 +8298,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 232ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-12-20T21:48:03Z",
-        expiresAt: "2026-12-21T21:48:03Z",
+        observedAt: "2026-12-21T20:48:38Z",
+        expiresAt: "2026-12-22T20:48:38Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8780,8 +8780,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Smoother Glycolic Acid Body Lotion 234ml",
       "8 fl oz / 234 mL",
       {
-        observedAt: "2026-12-20T21:48:03Z",
-        expiresAt: "2026-12-21T21:48:03Z",
+        observedAt: "2026-12-21T20:48:38Z",
+        expiresAt: "2026-12-22T20:48:38Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
