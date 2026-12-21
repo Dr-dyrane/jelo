@@ -195,8 +195,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Multi-Peptide Eye Cream",
       "0.5 fl oz / 15 ml",
       {
-        observedAt: "2026-12-20T10:48:19Z",
-        expiresAt: "2026-12-21T10:48:19Z",
+        observedAt: "2026-12-21T10:47:51Z",
+        expiresAt: "2026-12-22T10:47:51Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -2056,8 +2056,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Azelaic Acid Suspension 10%",
       "30 ml",
       {
-        observedAt: "2026-12-20T11:17:55Z",
-        expiresAt: "2026-12-21T11:17:55Z",
+        observedAt: "2026-12-21T10:47:52Z",
+        expiresAt: "2026-12-22T10:47:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
