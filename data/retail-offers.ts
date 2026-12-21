@@ -4362,8 +4362,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Vitamin C Gel Moussant Purifying Cleanser - 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-20T08:47:50Z",
-        expiresAt: "2026-12-21T08:47:50Z",
+        observedAt: "2026-12-21T07:48:34Z",
+        expiresAt: "2026-12-22T07:48:34Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6253,8 +6253,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "OGX Renewing+ Argan Oil of Morocco Extra Penetrating Oil 100ml",
       "3.3 fl oz",
       {
-        observedAt: "2026-12-20T08:47:50Z",
-        expiresAt: "2026-12-21T08:47:50Z",
+        observedAt: "2026-12-21T07:48:34Z",
+        expiresAt: "2026-12-22T07:48:34Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8189,8 +8189,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Brightener Vitamin C Brightening Body Wash 500ml",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2026-12-20T08:47:58Z",
-        expiresAt: "2026-12-21T08:47:58Z",
+        observedAt: "2026-12-21T07:48:37Z",
+        expiresAt: "2026-12-22T07:48:37Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
