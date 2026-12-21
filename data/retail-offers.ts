@@ -950,8 +950,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Medik8 Crystal Retinal 3 (30ml)",
       "30 ml",
       {
-        observedAt: "2026-12-20T22:47:55Z",
-        expiresAt: "2026-12-21T22:47:55Z",
+        observedAt: "2026-12-21T22:20:27Z",
+        expiresAt: "2026-12-22T22:20:27Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
