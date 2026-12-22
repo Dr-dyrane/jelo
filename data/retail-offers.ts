@@ -6219,8 +6219,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Soothe Glow Niacinamide Serum - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-21T16:49:20Z",
-        expiresAt: "2026-12-22T16:49:20Z",
+        observedAt: "2026-12-22T16:17:57Z",
+        expiresAt: "2026-12-23T16:17:57Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
@@ -8283,8 +8283,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 232ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-12-21T16:49:20Z",
-        expiresAt: "2026-12-22T16:49:20Z",
+        observedAt: "2026-12-22T16:17:56Z",
+        expiresAt: "2026-12-23T16:17:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
