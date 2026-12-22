@@ -4423,8 +4423,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave Hydrating Facial Cleanser, Face wash for Normal to Dry skin 473ml (US Version)",
       "473 ml",
       {
-        observedAt: "2026-12-21T09:17:54Z",
-        expiresAt: "2026-12-22T09:17:54Z",
+        observedAt: "2026-12-22T08:18:05Z",
+        expiresAt: "2026-12-23T08:18:05Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
@@ -4766,8 +4766,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NIVEA PERFECT & RADIANT BODY LOTION 400ML",
       "400 ml",
       {
-        observedAt: "2026-12-21T09:17:54Z",
-        expiresAt: "2026-12-22T09:17:54Z",
+        observedAt: "2026-12-22T08:18:06Z",
+        expiresAt: "2026-12-23T08:18:06Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5042,8 +5042,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-21T09:17:53Z",
-        expiresAt: "2026-12-22T09:17:53Z",
+        observedAt: "2026-12-22T08:18:06Z",
+        expiresAt: "2026-12-23T08:18:06Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
