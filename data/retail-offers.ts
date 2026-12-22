@@ -4271,8 +4271,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche Posay Mela B3 Serum - Dark Spot Corrector - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-21T15:18:01Z",
-        expiresAt: "2026-12-22T15:18:01Z",
+        observedAt: "2026-12-22T14:47:52Z",
+        expiresAt: "2026-12-23T14:47:52Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -4648,8 +4648,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin UreaRepair Plus 10% Urea Body Lotion, for Very Dry Skin, 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-21T15:18:02Z",
-        expiresAt: "2026-12-22T15:18:02Z",
+        observedAt: "2026-12-22T14:47:58Z",
+        expiresAt: "2026-12-23T14:47:58Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7711,8 +7711,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS A Control Azelaic Acid Cream 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-21T15:18:01Z",
-        expiresAt: "2026-12-22T15:18:01Z",
+        observedAt: "2026-12-22T14:47:58Z",
+        expiresAt: "2026-12-23T14:47:58Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7726,8 +7726,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-Control Azelaic Acid Cream 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-21T15:18:00Z",
-        expiresAt: "2026-12-22T15:18:00Z",
+        observedAt: "2026-12-22T14:48:00Z",
+        expiresAt: "2026-12-23T14:48:00Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
