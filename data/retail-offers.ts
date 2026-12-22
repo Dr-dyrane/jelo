@@ -71,8 +71,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Bright + Glow Body Gel Wash (Licorice Mulberry Root Extract)",
       "1000 ml",
       {
-        observedAt: "2026-12-21T07:18:39Z",
-        expiresAt: "2026-12-22T07:18:39Z",
+        observedAt: "2026-12-22T06:48:25Z",
+        expiresAt: "2026-12-23T06:48:25Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -3162,8 +3162,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Foaming Cleanser - 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-21T07:18:40Z",
-        expiresAt: "2026-12-22T07:18:40Z",
+        observedAt: "2026-12-22T06:48:54Z",
+        expiresAt: "2026-12-23T06:48:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5813,8 +5813,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash - 120ml",
       "120 ml",
       {
-        observedAt: "2026-12-21T07:18:41Z",
-        expiresAt: "2026-12-22T07:18:41Z",
+        observedAt: "2026-12-22T06:49:44Z",
+        expiresAt: "2026-12-23T06:49:44Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
