@@ -3982,8 +3982,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       {
         observedAt: "2026-12-21T17:19:19Z",
         expiresAt: "2026-12-22T17:19:19Z",
-        stock: "in-stock",
-        available: true,
+        stock: "unknown",
+        available: false,
         inventoryQuantity: 10,
         verificationMethod: "retailer_page",
       },
@@ -4148,8 +4148,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe PM Facial Moisturising Lotion 52ml",
       "52 ml",
       {
-        observedAt: "2026-12-21T19:17:51Z",
-        expiresAt: "2026-12-22T19:17:51Z",
+        observedAt: "2026-12-22T18:18:19Z",
+        expiresAt: "2026-12-23T18:18:19Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -8797,8 +8797,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Smoother Glycolic Acid Exfoliating Body Wash16.9 oz",
       "16.9 oz / 500 mL",
       {
-        observedAt: "2026-12-21T19:17:51Z",
-        expiresAt: "2026-12-22T19:17:51Z",
+        observedAt: "2026-12-22T18:18:22Z",
+        expiresAt: "2026-12-23T18:18:22Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
