@@ -1558,8 +1558,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Bright + Clear Face Cream",
       "75 ml",
       {
-        observedAt: "2026-12-21T06:52:08Z",
-        expiresAt: "2026-12-22T06:52:08Z",
+        observedAt: "2026-12-22T06:17:52Z",
+        expiresAt: "2026-12-23T06:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6067,8 +6067,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum For Face (Oil Free) 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-21T06:52:10Z",
-        expiresAt: "2026-12-22T06:52:10Z",
+        observedAt: "2026-12-22T06:17:52Z",
+        expiresAt: "2026-12-23T06:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
