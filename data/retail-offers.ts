@@ -1828,8 +1828,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "547 ml / 18.5 fl oz",
       {
         available: false,
-        observedAt: "2026-12-22T23:48:40Z",
-        expiresAt: "2026-12-23T23:48:40Z",
+        observedAt: "2026-12-23T23:17:54Z",
+        expiresAt: "2026-12-24T23:17:54Z",
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
       },
@@ -6157,8 +6157,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Soothe & Glow Niacinamide serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-22T23:48:36Z",
-        expiresAt: "2026-12-23T23:48:36Z",
+        observedAt: "2026-12-23T23:17:51Z",
+        expiresAt: "2026-12-24T23:17:51Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
@@ -7033,8 +7033,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Enhance Gel Cream Cleanser 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-22T23:48:40Z",
-        expiresAt: "2026-12-23T23:48:40Z",
+        observedAt: "2026-12-23T23:17:54Z",
+        expiresAt: "2026-12-24T23:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
