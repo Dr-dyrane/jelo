@@ -487,8 +487,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Pink Champagne Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-22T13:47:58Z",
-        expiresAt: "2026-12-23T13:47:58Z",
+        observedAt: "2026-12-23T13:18:32Z",
+        expiresAt: "2026-12-24T13:18:32Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3378,8 +3378,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Blemish Gel Moisturizer 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-22T13:47:51Z",
-        expiresAt: "2026-12-23T13:47:51Z",
+        observedAt: "2026-12-23T13:18:11Z",
+        expiresAt: "2026-12-24T13:18:11Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6437,8 +6437,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Hydrating Gentle Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-22T13:48:00Z",
-        expiresAt: "2026-12-23T13:48:00Z",
+        observedAt: "2026-12-23T13:18:29Z",
+        expiresAt: "2026-12-24T13:18:29Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8096,8 +8096,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium BHA liquid Exfoliant 2% 120 ML / 4.0 FL OZ",
       "4.0 fl oz / 120 mL",
       {
-        observedAt: "2026-12-22T13:48:01Z",
-        expiresAt: "2026-12-23T13:48:01Z",
+        observedAt: "2026-12-23T13:17:55Z",
+        expiresAt: "2026-12-24T13:17:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
