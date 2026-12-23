@@ -950,8 +950,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Medik8 Crystal Retinal 3 (30ml)",
       "30 ml",
       {
-        observedAt: "2026-12-22T21:48:51Z",
-        expiresAt: "2026-12-23T21:48:51Z",
+        observedAt: "2026-12-23T21:18:35Z",
+        expiresAt: "2026-12-24T21:18:35Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2601,8 +2601,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Niacinamide Serum",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-22T20:49:08Z",
-        expiresAt: "2026-12-23T20:49:08Z",
+        observedAt: "2026-12-23T21:18:36Z",
+        expiresAt: "2026-12-24T21:18:36Z",
         sellerName: "luxury skincare",
         available: true,
         stock: "in-stock",
