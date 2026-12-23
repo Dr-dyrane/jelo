@@ -1751,8 +1751,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Mediana Leave-in Conditioning Milk - 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-22T03:47:51Z",
-        expiresAt: "2026-12-23T03:47:51Z",
+        observedAt: "2026-12-23T03:18:56Z",
+        expiresAt: "2026-12-24T03:18:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7553,8 +7553,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Abib Clear Spot Serum 7.325 Pump With Seamoss Extract - 30ml",
       "30 ml / 1.01 fl oz",
       {
-        observedAt: "2026-12-22T03:47:51Z",
-        expiresAt: "2026-12-23T03:47:51Z",
+        observedAt: "2026-12-23T03:19:16Z",
+        expiresAt: "2026-12-24T03:19:16Z",
         stock: "in-stock",
         available: true,
         sellerName: "Radiant ageless beauty hub",
