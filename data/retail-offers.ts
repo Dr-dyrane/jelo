@@ -6833,8 +6833,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "The Ordinary Glycolic Acid 7% Exfoliating Toner",
       "240 ml",
       {
-        observedAt: "2026-12-22T22:21:38Z",
-        expiresAt: "2026-12-23T22:21:38Z",
+        observedAt: "2026-12-23T21:47:55Z",
+        expiresAt: "2026-12-24T21:47:55Z",
         inventoryQuantity: 1,
         stock: "in-stock",
         available: true,
