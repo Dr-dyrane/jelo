@@ -1391,8 +1391,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "30 ml",
       {
         available: true,
-        observedAt: "2026-12-22T13:18:02Z",
-        expiresAt: "2026-12-23T13:18:02Z",
+        observedAt: "2026-12-23T12:47:51Z",
+        expiresAt: "2026-12-24T12:47:51Z",
         stock: "in-stock",
         verificationMethod: "retailer_page",
       },
@@ -2495,8 +2495,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum; GTIN 810019610462",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-22T13:18:02Z",
-        expiresAt: "2026-12-23T13:18:02Z",
+        observedAt: "2026-12-23T12:47:51Z",
+        expiresAt: "2026-12-24T12:47:51Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -5252,8 +5252,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-Control 10% Azelaic Acid Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-22T13:18:02Z",
-        expiresAt: "2026-12-23T13:18:02Z",
+        observedAt: "2026-12-23T12:47:51Z",
+        expiresAt: "2026-12-24T12:47:51Z",
         stock: "in-stock",
         available: true,
         inventoryQuantity: 2,
