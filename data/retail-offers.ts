@@ -2677,8 +2677,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Brightening Jelly Cleanser",
       "150 ml",
       {
-        observedAt: "2026-12-23T20:18:53Z",
-        expiresAt: "2026-12-24T20:18:53Z",
+        observedAt: "2026-12-24T21:17:59Z",
+        expiresAt: "2026-12-25T21:17:59Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -2907,8 +2907,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Acne Foaming Cream Cleanser 4% Benzoyl Peroxide",
       "150 ml / 5 fl oz",
       {
-        observedAt: "2026-12-23T20:19:25Z",
-        expiresAt: "2026-12-24T20:19:25Z",
+        observedAt: "2026-12-24T21:17:59Z",
+        expiresAt: "2026-12-25T21:17:59Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -6833,8 +6833,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "The Ordinary Glycolic Acid 7% Exfoliating Toner",
       "240 ml",
       {
-        observedAt: "2026-12-23T21:47:55Z",
-        expiresAt: "2026-12-24T21:47:55Z",
+        observedAt: "2026-12-24T21:17:55Z",
+        expiresAt: "2026-12-25T21:17:55Z",
         inventoryQuantity: 1,
         stock: "in-stock",
         available: true,
