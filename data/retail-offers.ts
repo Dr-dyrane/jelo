@@ -3408,8 +3408,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Blemish Gel Face Moisturiser 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-23T10:17:50Z",
-        expiresAt: "2026-12-24T10:17:50Z",
+        observedAt: "2026-12-24T09:47:50Z",
+        expiresAt: "2026-12-25T09:47:50Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5391,9 +5391,9 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "200 ml",
       {
         observedAt: "2026-12-23T10:17:55Z",
-        expiresAt: "2026-12-24T10:17:55Z",
-        stock: "in-stock",
-        available: true,
+        expiresAt: "2026-12-24T09:47:53Z",
+        stock: "unknown",
+        available: false,
         verificationMethod: "retailer_page",
       },
     ),
