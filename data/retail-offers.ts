@@ -5315,8 +5315,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-Pro Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-23T20:48:35Z",
-        expiresAt: "2026-12-24T20:48:35Z",
+        observedAt: "2026-12-24T20:17:51Z",
+        expiresAt: "2026-12-25T20:17:51Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
