@@ -4315,8 +4315,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay MelaB3 Serum Intense Anti-Dark Spot Serum for Hyperpigmentation 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-23T10:47:53Z",
-        expiresAt: "2026-12-24T10:47:53Z",
+        observedAt: "2026-12-24T10:17:59Z",
+        expiresAt: "2026-12-25T10:17:59Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -6756,8 +6756,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Tresemme Keratin Smooth Weightless Conditioner 828ml",
       "828 ml",
       {
-        observedAt: "2026-12-23T10:47:52Z",
-        expiresAt: "2026-12-24T10:47:52Z",
+        observedAt: "2026-12-24T10:18:00Z",
+        expiresAt: "2026-12-25T10:18:00Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
