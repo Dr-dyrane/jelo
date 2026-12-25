@@ -3378,8 +3378,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Blemish Gel Moisturizer 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-24T12:47:50Z",
-        expiresAt: "2026-12-25T12:47:50Z",
+        observedAt: "2026-12-25T12:17:50Z",
+        expiresAt: "2026-12-26T12:17:50Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6437,8 +6437,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Facefacts Ceramide Hydrating Gentle Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-24T12:47:51Z",
-        expiresAt: "2026-12-25T12:47:51Z",
+        observedAt: "2026-12-25T12:17:52Z",
+        expiresAt: "2026-12-26T12:17:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8096,8 +8096,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium BHA liquid Exfoliant 2% 120 ML / 4.0 FL OZ",
       "4.0 fl oz / 120 mL",
       {
-        observedAt: "2026-12-24T12:47:51Z",
-        expiresAt: "2026-12-25T12:47:51Z",
+        observedAt: "2026-12-25T12:17:51Z",
+        expiresAt: "2026-12-26T12:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
