@@ -950,8 +950,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Medik8 Crystal Retinal 3 (30ml)",
       "30 ml",
       {
-        observedAt: "2026-12-24T20:50:03Z",
-        expiresAt: "2026-12-25T20:50:03Z",
+        observedAt: "2026-12-25T20:18:35Z",
+        expiresAt: "2026-12-26T20:18:35Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2677,8 +2677,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Brightening Jelly Cleanser",
       "150 ml",
       {
-        observedAt: "2026-12-24T21:17:59Z",
-        expiresAt: "2026-12-25T21:17:59Z",
+        observedAt: "2026-12-25T20:18:39Z",
+        expiresAt: "2026-12-26T20:18:39Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -2907,8 +2907,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Acne Foaming Cream Cleanser 4% Benzoyl Peroxide",
       "150 ml / 5 fl oz",
       {
-        observedAt: "2026-12-24T21:17:59Z",
-        expiresAt: "2026-12-25T21:17:59Z",
+        observedAt: "2026-12-25T20:18:44Z",
+        expiresAt: "2026-12-26T20:18:44Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -6833,8 +6833,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "The Ordinary Glycolic Acid 7% Exfoliating Toner",
       "240 ml",
       {
-        observedAt: "2026-12-24T21:17:55Z",
-        expiresAt: "2026-12-25T21:17:55Z",
+        observedAt: "2026-12-25T20:18:35Z",
+        expiresAt: "2026-12-26T20:18:35Z",
         inventoryQuantity: 1,
         stock: "in-stock",
         available: true,
