@@ -8283,8 +8283,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 232ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-12-24T15:17:54Z",
-        expiresAt: "2026-12-25T15:17:54Z",
+        observedAt: "2026-12-25T14:47:53Z",
+        expiresAt: "2026-12-26T14:47:53Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
