@@ -1391,8 +1391,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "30 ml",
       {
         available: true,
-        observedAt: "2026-12-24T12:18:05Z",
-        expiresAt: "2026-12-25T12:18:05Z",
+        observedAt: "2026-12-25T11:47:52Z",
+        expiresAt: "2026-12-26T11:47:52Z",
         stock: "in-stock",
         verificationMethod: "retailer_page",
       },
@@ -2495,8 +2495,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum; GTIN 810019610462",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-24T12:18:12Z",
-        expiresAt: "2026-12-25T12:18:12Z",
+        observedAt: "2026-12-25T11:47:51Z",
+        expiresAt: "2026-12-26T11:47:51Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -5102,8 +5102,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Formula Salicylic Acid + Zinc Clarifying Toner - 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-24T12:17:56Z",
-        expiresAt: "2026-12-25T12:17:56Z",
+        observedAt: "2026-12-25T11:47:51Z",
+        expiresAt: "2026-12-26T11:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5252,8 +5252,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-Control 10% Azelaic Acid Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-24T12:18:12Z",
-        expiresAt: "2026-12-25T12:18:12Z",
+        observedAt: "2026-12-25T11:47:51Z",
+        expiresAt: "2026-12-26T11:47:51Z",
         stock: "in-stock",
         available: true,
         inventoryQuantity: 2,
