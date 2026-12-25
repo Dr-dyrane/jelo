@@ -517,8 +517,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "EOS Pink Champagne Wash 473ml",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-24T02:17:49Z",
-        expiresAt: "2026-12-25T02:17:49Z",
+        observedAt: "2026-12-25T01:17:55Z",
+        expiresAt: "2026-12-26T01:17:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2465,8 +2465,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum; GTIN 810019610462",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-24T02:17:50Z",
-        expiresAt: "2026-12-25T02:17:50Z",
+        observedAt: "2026-12-25T01:17:56Z",
+        expiresAt: "2026-12-26T01:17:56Z",
         verificationMethod: "retailer_page",
         available: true,
         stock: "in-stock",
@@ -2738,8 +2738,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave Moisturizing Cream For Dry To Very Dry Skin - 454g",
       "454 g",
       {
-        observedAt: "2026-12-24T02:17:50Z",
-        expiresAt: "2026-12-25T02:17:50Z",
+        observedAt: "2026-12-25T01:17:56Z",
+        expiresAt: "2026-12-26T01:17:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5268,8 +5268,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-Control 10% Azelaic Acid Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-24T02:17:52Z",
-        expiresAt: "2026-12-25T02:17:52Z",
+        observedAt: "2026-12-25T01:17:56Z",
+        expiresAt: "2026-12-26T01:17:56Z",
         stock: "in-stock",
         available: true,
         inventoryQuantity: 3,
