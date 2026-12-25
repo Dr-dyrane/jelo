@@ -4888,8 +4888,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Simple Kind to Skin Refreshing Facial Gel Wash 150ML",
       "150 ml",
       {
-        observedAt: "2026-12-24T16:17:55Z",
-        expiresAt: "2026-12-25T16:17:55Z",
+        observedAt: "2026-12-25T15:47:53Z",
+        expiresAt: "2026-12-26T15:47:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5164,8 +5164,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A Control 10% Azelaic Acid Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-24T16:17:57Z",
-        expiresAt: "2026-12-25T16:17:57Z",
+        observedAt: "2026-12-25T15:47:53Z",
+        expiresAt: "2026-12-26T15:47:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7924,8 +7924,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrating Bright Body Gel Wash 1000ml",
       "1000 ml",
       {
-        observedAt: "2026-12-24T16:17:56Z",
-        expiresAt: "2026-12-25T16:17:56Z",
+        observedAt: "2026-12-25T15:47:50Z",
+        expiresAt: "2026-12-26T15:47:50Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
