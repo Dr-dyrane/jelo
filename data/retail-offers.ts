@@ -2010,8 +2010,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Blemish Control Face Cleanser With 2% Salicylic Acid & Niacinamide Blemish-Prone Skin 236ml",
       "236 ml",
       {
-        observedAt: "2026-12-24T05:17:49Z",
-        expiresAt: "2026-12-25T05:17:49Z",
+        observedAt: "2026-12-25T04:47:48Z",
+        expiresAt: "2026-12-26T04:47:48Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
