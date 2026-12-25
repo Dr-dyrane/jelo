@@ -487,8 +487,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Pink Champagne Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-24T14:18:00Z",
-        expiresAt: "2026-12-25T14:18:00Z",
+        observedAt: "2026-12-25T13:47:54Z",
+        expiresAt: "2026-12-26T13:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3363,8 +3363,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Blemish Gel Moisturiser",
       "50 ml",
       {
-        observedAt: "2026-12-24T14:18:00Z",
-        expiresAt: "2026-12-25T14:18:00Z",
+        observedAt: "2026-12-25T13:47:54Z",
+        expiresAt: "2026-12-26T13:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
