@@ -4797,8 +4797,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nivea Perfect & Radiant Body lotion | 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-25T21:47:50Z",
-        expiresAt: "2026-12-26T21:47:50Z",
+        observedAt: "2026-12-26T21:20:00Z",
+        expiresAt: "2026-12-27T21:20:00Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
