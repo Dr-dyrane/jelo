@@ -7183,8 +7183,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua Zero Cast Moisturizing Finish Sunscreen 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-25T10:17:58Z",
-        expiresAt: "2026-12-26T10:17:58Z",
+        observedAt: "2026-12-26T09:47:53Z",
+        expiresAt: "2026-12-27T09:47:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7434,8 +7434,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Effaclar Purifying Foaming Gel Cleanser for Oily Sensitive Skin 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-25T10:17:57Z",
-        expiresAt: "2026-12-26T10:17:57Z",
+        observedAt: "2026-12-26T09:47:52Z",
+        expiresAt: "2026-12-27T09:47:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8530,8 +8530,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium Multi-Peptide Moisturizer - 50ml",
       "1.7 oz / 50 mL",
       {
-        observedAt: "2026-12-25T10:17:57Z",
-        expiresAt: "2026-12-26T10:17:57Z",
+        observedAt: "2026-12-26T09:47:54Z",
+        expiresAt: "2026-12-27T09:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
