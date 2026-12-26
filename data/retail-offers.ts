@@ -3842,8 +3842,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrate + Protect Body Lotion",
       "500 ml",
       {
-        observedAt: "2026-12-25T06:47:58Z",
-        expiresAt: "2026-12-26T06:47:58Z",
+        observedAt: "2026-12-26T06:17:54Z",
+        expiresAt: "2026-12-27T06:17:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5057,8 +5057,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Formula Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-25T06:47:56Z",
-        expiresAt: "2026-12-26T06:47:56Z",
+        observedAt: "2026-12-26T06:17:52Z",
+        expiresAt: "2026-12-27T06:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
