@@ -1558,8 +1558,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Bright + Clear Face Cream",
       "75 ml",
       {
-        observedAt: "2026-12-25T04:17:50Z",
-        expiresAt: "2026-12-26T04:17:50Z",
+        observedAt: "2026-12-26T03:48:20Z",
+        expiresAt: "2026-12-27T03:48:20Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2010,8 +2010,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Blemish Control Face Cleanser With 2% Salicylic Acid & Niacinamide Blemish-Prone Skin 236ml",
       "236 ml",
       {
-        observedAt: "2026-12-25T04:47:48Z",
-        expiresAt: "2026-12-26T04:47:48Z",
+        observedAt: "2026-12-26T03:48:31Z",
+        expiresAt: "2026-12-27T03:48:31Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6067,8 +6067,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum For Face (Oil Free) 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-25T04:17:50Z",
-        expiresAt: "2026-12-26T04:17:50Z",
+        observedAt: "2026-12-26T03:48:20Z",
+        expiresAt: "2026-12-27T03:48:20Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
