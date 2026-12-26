@@ -2876,8 +2876,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cerave SA smoothing cleanser For Dry Rough Bumpy Skin 16oz",
       "473 ml",
       {
-        observedAt: "2026-12-25T10:17:51Z",
-        expiresAt: "2026-12-26T10:17:51Z",
+        observedAt: "2026-12-26T09:17:59Z",
+        expiresAt: "2026-12-27T09:17:59Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -3825,8 +3825,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cécred Moisturizing Deep Conditioner 300ml",
       "300 ml / 10 fl oz",
       {
-        observedAt: "2026-12-25T10:17:50Z",
-        expiresAt: "2026-12-26T10:17:50Z",
+        observedAt: "2026-12-26T09:17:56Z",
+        expiresAt: "2026-12-27T09:17:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5390,8 +5390,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-pro Rice & Txa Toner - 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-25T10:17:52Z",
-        expiresAt: "2026-12-26T10:17:52Z",
+        observedAt: "2026-12-26T09:17:56Z",
+        expiresAt: "2026-12-27T09:17:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
