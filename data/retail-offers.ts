@@ -2056,8 +2056,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Azelaic Acid Suspension 10%",
       "30 ml",
       {
-        observedAt: "2026-12-25T09:18:07Z",
-        expiresAt: "2026-12-26T09:18:07Z",
+        observedAt: "2026-12-26T08:18:40Z",
+        expiresAt: "2026-12-27T08:18:40Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3408,8 +3408,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Blemish Gel Face Moisturiser 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-25T08:48:37Z",
-        expiresAt: "2026-12-26T08:48:37Z",
+        observedAt: "2026-12-26T08:18:37Z",
+        expiresAt: "2026-12-27T08:18:37Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
