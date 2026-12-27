@@ -1995,8 +1995,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Blemish Control Face Cleanser",
       "236 ml",
       {
-        observedAt: "2026-12-26T18:49:09Z",
-        expiresAt: "2026-12-27T18:49:09Z",
+        observedAt: "2026-12-27T18:17:51Z",
+        expiresAt: "2026-12-28T18:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4663,8 +4663,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Urea Repair Plus 10% Urea Lotion 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-26T18:48:55Z",
-        expiresAt: "2026-12-27T18:48:55Z",
+        observedAt: "2026-12-27T18:17:59Z",
+        expiresAt: "2026-12-28T18:17:59Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5315,8 +5315,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-Pro Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-26T18:49:06Z",
-        expiresAt: "2026-12-27T18:49:06Z",
+        observedAt: "2026-12-27T18:17:51Z",
+        expiresAt: "2026-12-28T18:17:51Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -6802,8 +6802,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "The Ordinary Glycolic Acid 7% Exfoliating Toner; GTIN 769915234060",
       "240 ml",
       {
-        observedAt: "2026-12-26T18:49:08Z",
-        expiresAt: "2026-12-27T18:49:08Z",
+        observedAt: "2026-12-27T18:17:51Z",
+        expiresAt: "2026-12-28T18:17:51Z",
         inventoryQuantity: 2,
         stock: "in-stock",
         available: true,
