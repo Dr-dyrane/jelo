@@ -487,8 +487,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Pink Champagne Body Wash",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-26T13:17:54Z",
-        expiresAt: "2026-12-27T13:17:54Z",
+        observedAt: "2026-12-27T12:47:54Z",
+        expiresAt: "2026-12-28T12:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3363,8 +3363,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Blemish Gel Moisturiser",
       "50 ml",
       {
-        observedAt: "2026-12-26T13:17:54Z",
-        expiresAt: "2026-12-27T13:17:54Z",
+        observedAt: "2026-12-27T12:47:54Z",
+        expiresAt: "2026-12-28T12:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3965,8 +3965,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "SKIN BY ZARON -VITAMIN C (Brightening & Moisturizing) Body Lotion 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-26T12:48:06Z",
-        expiresAt: "2026-12-27T12:48:06Z",
+        observedAt: "2026-12-27T12:47:57Z",
+        expiresAt: "2026-12-28T12:47:57Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5330,8 +5330,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS -MELA-PRO Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-26T12:48:05Z",
-        expiresAt: "2026-12-27T12:48:05Z",
+        observedAt: "2026-12-27T12:47:57Z",
+        expiresAt: "2026-12-28T12:47:57Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
