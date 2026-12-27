@@ -1751,8 +1751,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Mediana Leave-in Conditioning Milk - 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-26T02:17:58Z",
-        expiresAt: "2026-12-27T02:17:58Z",
+        observedAt: "2026-12-27T01:47:51Z",
+        expiresAt: "2026-12-28T01:47:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3071,8 +3071,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Foaming Cleanser",
       "400 ml",
       {
-        observedAt: "2026-12-26T02:18:00Z",
-        expiresAt: "2026-12-27T02:18:00Z",
+        observedAt: "2026-12-27T01:47:54Z",
+        expiresAt: "2026-12-28T01:47:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3425,8 +3425,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Body Lotion",
       "400 ml",
       {
-        observedAt: "2026-12-26T02:18:00Z",
-        expiresAt: "2026-12-27T02:18:00Z",
+        observedAt: "2026-12-27T01:47:53Z",
+        expiresAt: "2026-12-28T01:47:53Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
