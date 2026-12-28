@@ -1828,8 +1828,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "547 ml / 18.5 fl oz",
       {
         available: false,
-        observedAt: "2026-12-27T20:48:38Z",
-        expiresAt: "2026-12-28T20:48:38Z",
+        observedAt: "2026-12-28T20:17:55Z",
+        expiresAt: "2026-12-29T20:17:55Z",
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
       },
@@ -4797,8 +4797,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nivea Perfect & Radiant Body lotion | 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-27T20:48:37Z",
-        expiresAt: "2026-12-28T20:48:37Z",
+        observedAt: "2026-12-28T20:17:53Z",
+        expiresAt: "2026-12-29T20:17:53Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
@@ -7033,8 +7033,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Enhance Gel Cream Cleanser 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-27T20:48:38Z",
-        expiresAt: "2026-12-28T20:48:38Z",
+        observedAt: "2026-12-28T20:17:55Z",
+        expiresAt: "2026-12-29T20:17:55Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
