@@ -1752,9 +1752,9 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "250 ml",
       {
         observedAt: "2026-12-27T01:47:51Z",
-        expiresAt: "2026-12-28T01:47:51Z",
-        stock: "in-stock",
-        available: true,
+        expiresAt: "2026-12-28T00:47:57Z",
+        stock: "unknown",
+        available: false,
         verificationMethod: "retailer_page",
       },
     ),
@@ -7555,8 +7555,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       {
         observedAt: "2026-12-26T02:17:58Z",
         expiresAt: "2026-12-27T02:17:58Z",
-        stock: "in-stock",
-        available: true,
+        stock: "unknown",
+        available: false,
         sellerName: "Radiant ageless beauty hub",
         verificationMethod: "retailer_page",
       },
