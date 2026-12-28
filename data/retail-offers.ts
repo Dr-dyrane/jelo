@@ -517,8 +517,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "EOS Pink Champagne Wash 473ml",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-27T23:18:20Z",
-        expiresAt: "2026-12-28T23:18:20Z",
+        observedAt: "2026-12-28T22:48:35Z",
+        expiresAt: "2026-12-29T22:48:35Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5268,8 +5268,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-Control 10% Azelaic Acid Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-27T23:18:23Z",
-        expiresAt: "2026-12-28T23:18:23Z",
+        observedAt: "2026-12-28T22:48:40Z",
+        expiresAt: "2026-12-29T22:48:40Z",
         stock: "in-stock",
         available: true,
         inventoryQuantity: 3,
@@ -8718,8 +8718,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium Retinol Complex Serum 1.0 FL 0Z/30 ml(Packaging may Vary)",
       "1.0 fl oz / 30 mL",
       {
-        observedAt: "2026-12-27T22:48:41Z",
-        expiresAt: "2026-12-28T22:48:41Z",
+        observedAt: "2026-12-28T22:48:37Z",
+        expiresAt: "2026-12-29T22:48:37Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
