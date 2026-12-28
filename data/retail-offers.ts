@@ -1391,8 +1391,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "30 ml",
       {
         available: true,
-        observedAt: "2026-12-27T10:47:51Z",
-        expiresAt: "2026-12-28T10:47:51Z",
+        observedAt: "2026-12-28T09:47:56Z",
+        expiresAt: "2026-12-29T09:47:56Z",
         stock: "in-stock",
         verificationMethod: "retailer_page",
       },
@@ -2176,8 +2176,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Cosrx - Advanced Snail 96 Mucin Power Essence - 100ml",
       "100 ml",
       {
-        observedAt: "2026-12-27T10:17:50Z",
-        expiresAt: "2026-12-28T10:17:50Z",
+        observedAt: "2026-12-28T09:47:56Z",
+        expiresAt: "2026-12-29T09:47:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -2495,8 +2495,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum; GTIN 810019610462",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-27T10:47:52Z",
-        expiresAt: "2026-12-28T10:47:52Z",
+        observedAt: "2026-12-28T09:47:57Z",
+        expiresAt: "2026-12-29T09:47:57Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -5252,8 +5252,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-Control 10% Azelaic Acid Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-27T10:47:51Z",
-        expiresAt: "2026-12-28T10:47:51Z",
+        observedAt: "2026-12-28T09:47:57Z",
+        expiresAt: "2026-12-29T09:47:57Z",
         stock: "in-stock",
         available: true,
         inventoryQuantity: 2,
