@@ -2540,8 +2540,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-27T14:17:49Z",
-        expiresAt: "2026-12-28T14:17:49Z",
+        observedAt: "2026-12-28T13:17:50Z",
+        expiresAt: "2026-12-29T13:17:50Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -3965,8 +3965,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "SKIN BY ZARON -VITAMIN C (Brightening & Moisturizing) Body Lotion 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-27T12:47:57Z",
-        expiresAt: "2026-12-28T12:47:57Z",
+        observedAt: "2026-12-28T13:17:54Z",
+        expiresAt: "2026-12-29T13:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5330,8 +5330,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS -MELA-PRO Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-27T12:47:57Z",
-        expiresAt: "2026-12-28T12:47:57Z",
+        observedAt: "2026-12-28T13:17:54Z",
+        expiresAt: "2026-12-29T13:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
