@@ -4255,8 +4255,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Mela B3 Dark Spot Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-28T23:48:30Z",
-        expiresAt: "2026-12-29T23:48:30Z",
+        observedAt: "2026-12-29T23:48:39Z",
+        expiresAt: "2026-12-30T23:48:39Z",
         stock: "out-of-stock",
         available: false,
         priceComparison: "exclude",
