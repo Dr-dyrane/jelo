@@ -2178,8 +2178,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       {
         observedAt: "2026-12-28T09:47:56Z",
         expiresAt: "2026-12-29T09:47:56Z",
-        available: true,
-        stock: "in-stock",
+        available: false,
+        stock: "unknown",
         verificationMethod: "retailer_page",
       },
     ),
@@ -5103,9 +5103,9 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "200 ml",
       {
         observedAt: "2026-12-28T10:48:03Z",
-        expiresAt: "2026-12-29T10:48:03Z",
-        stock: "in-stock",
-        available: true,
+        expiresAt: "2026-12-29T10:17:59Z",
+        stock: "unknown",
+        available: false,
         verificationMethod: "retailer_page",
       },
     ),
