@@ -1435,8 +1435,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Anua 10% Niacinamide + 4% TXA Acid Serum",
       "30 ml",
       {
-        observedAt: "2026-12-28T06:17:55Z",
-        expiresAt: "2026-12-29T06:17:55Z",
+        observedAt: "2026-12-29T05:48:00Z",
+        expiresAt: "2026-12-30T05:48:00Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2448,8 +2448,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Benton Honest Cleansing Foam; GTIN 8809540510251",
       "150 g",
       {
-        observedAt: "2026-12-28T06:17:55Z",
-        expiresAt: "2026-12-29T06:17:55Z",
+        observedAt: "2026-12-29T05:48:00Z",
+        expiresAt: "2026-12-30T05:48:00Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4012,8 +4012,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Skin by Zaron Vitamin C Body Wash",
       "650 ml",
       {
-        observedAt: "2026-12-28T06:17:55Z",
-        expiresAt: "2026-12-29T06:17:55Z",
+        observedAt: "2026-12-29T05:48:00Z",
+        expiresAt: "2026-12-30T05:48:00Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4393,8 +4393,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Hydrating Cleanser 473ml",
       "473 ml",
       {
-        observedAt: "2026-12-28T06:17:55Z",
-        expiresAt: "2026-12-29T06:17:55Z",
+        observedAt: "2026-12-29T05:48:00Z",
+        expiresAt: "2026-12-30T05:48:00Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
