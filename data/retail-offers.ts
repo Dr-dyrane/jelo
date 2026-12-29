@@ -3965,8 +3965,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "SKIN BY ZARON -VITAMIN C (Brightening & Moisturizing) Body Lotion 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-28T13:17:54Z",
-        expiresAt: "2026-12-29T13:17:54Z",
+        observedAt: "2026-12-29T12:48:12Z",
+        expiresAt: "2026-12-30T12:48:12Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5330,8 +5330,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NINELESS -MELA-PRO Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-28T13:17:54Z",
-        expiresAt: "2026-12-29T13:17:54Z",
+        observedAt: "2026-12-29T12:48:12Z",
+        expiresAt: "2026-12-30T12:48:12Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
