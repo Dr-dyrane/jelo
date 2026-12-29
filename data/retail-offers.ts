@@ -1932,8 +1932,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Foaming Facial Cleanser 8 oz (237ml) US Version",
       "236 ml",
       {
-        observedAt: "2026-12-28T13:48:12Z",
-        expiresAt: "2026-12-29T13:48:12Z",
+        observedAt: "2026-12-29T14:48:01Z",
+        expiresAt: "2026-12-30T14:48:01Z",
         stock: "out-of-stock",
         available: false,
         priceComparison: "exclude",
@@ -4300,8 +4300,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche Posay Mela B3 Serum – Dark Spot Corrector – 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-28T13:48:12Z",
-        expiresAt: "2026-12-29T13:48:12Z",
+        observedAt: "2026-12-29T14:48:01Z",
+        expiresAt: "2026-12-30T14:48:01Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4888,8 +4888,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Simple Kind to Skin Refreshing Facial Gel Wash 150ML",
       "150 ml",
       {
-        observedAt: "2026-12-28T14:17:56Z",
-        expiresAt: "2026-12-29T14:17:56Z",
+        observedAt: "2026-12-29T14:47:55Z",
+        expiresAt: "2026-12-30T14:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5164,8 +5164,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A Control 10% Azelaic Acid Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-28T14:17:56Z",
-        expiresAt: "2026-12-29T14:17:56Z",
+        observedAt: "2026-12-29T14:47:55Z",
+        expiresAt: "2026-12-30T14:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
