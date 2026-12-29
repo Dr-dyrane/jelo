@@ -71,8 +71,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Bright + Glow Body Gel Wash (Licorice Mulberry Root Extract)",
       "1000 ml",
       {
-        observedAt: "2026-12-28T03:47:53Z",
-        expiresAt: "2026-12-29T03:47:53Z",
+        observedAt: "2026-12-29T03:17:54Z",
+        expiresAt: "2026-12-30T03:17:54Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5767,8 +5767,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Collagen & Hydrating Serum With Ceramides - 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-28T03:47:53Z",
-        expiresAt: "2026-12-29T03:47:53Z",
+        observedAt: "2026-12-29T03:17:51Z",
+        expiresAt: "2026-12-30T03:17:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
