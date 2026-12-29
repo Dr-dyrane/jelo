@@ -3071,8 +3071,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Foaming Cleanser",
       "400 ml",
       {
-        observedAt: "2026-12-28T03:17:54Z",
-        expiresAt: "2026-12-29T03:17:54Z",
+        observedAt: "2026-12-29T02:47:53Z",
+        expiresAt: "2026-12-30T02:47:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3425,8 +3425,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Body Lotion",
       "400 ml",
       {
-        observedAt: "2026-12-28T03:17:54Z",
-        expiresAt: "2026-12-29T03:17:54Z",
+        observedAt: "2026-12-29T02:47:53Z",
+        expiresAt: "2026-12-30T02:47:53Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
