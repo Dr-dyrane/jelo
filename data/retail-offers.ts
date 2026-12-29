@@ -3013,7 +3013,7 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
         observedAt: "2026-12-22T02:47:53Z",
         expiresAt: "2026-12-23T02:47:53Z",
         available: false,
-        stock: "out-of-stock",
+        stock: "unknown",
         verificationMethod: "retailer_page",
       },
     ),
@@ -8038,7 +8038,7 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       {
         observedAt: "2026-12-22T02:18:26Z",
         expiresAt: "2026-12-23T02:18:26Z",
-        stock: "out-of-stock",
+        stock: "unknown",
         available: false,
         verificationMethod: "retailer_page",
       },
