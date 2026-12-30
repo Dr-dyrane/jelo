@@ -71,8 +71,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Bright + Glow Body Gel Wash (Licorice Mulberry Root Extract)",
       "1000 ml",
       {
-        observedAt: "2026-12-29T03:17:54Z",
-        expiresAt: "2026-12-30T03:17:54Z",
+        observedAt: "2026-12-30T02:47:52Z",
+        expiresAt: "2026-12-31T02:47:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -5768,9 +5768,9 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "30 ml",
       {
         observedAt: "2026-12-29T03:17:51Z",
-        expiresAt: "2026-12-30T03:17:51Z",
-        stock: "in-stock",
-        available: true,
+        expiresAt: "2026-12-30T02:47:51Z",
+        stock: "unknown",
+        available: false,
         verificationMethod: "retailer_page",
       },
     ),
