@@ -7434,8 +7434,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Effaclar Purifying Foaming Gel Cleanser for Oily Sensitive Skin 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-29T07:47:57Z",
-        expiresAt: "2026-12-30T07:47:57Z",
+        observedAt: "2026-12-30T07:17:52Z",
+        expiresAt: "2026-12-31T07:17:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
