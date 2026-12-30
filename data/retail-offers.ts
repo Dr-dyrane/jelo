@@ -1631,8 +1631,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Bright + Clear Face Cream 75ml",
       "75 ml",
       {
-        observedAt: "2026-12-29T23:18:34Z",
-        expiresAt: "2026-12-30T23:18:34Z",
+        observedAt: "2026-12-30T23:18:47Z",
+        expiresAt: "2026-12-31T23:18:47Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3393,8 +3393,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FACEFACTS -CERAMIDE BLEMISH GEL MOISTURISER 50ML",
       "50 ml",
       {
-        observedAt: "2026-12-29T23:18:40Z",
-        expiresAt: "2026-12-30T23:18:40Z",
+        observedAt: "2026-12-30T23:18:46Z",
+        expiresAt: "2026-12-31T23:18:46Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3455,8 +3455,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Body Lotion 13.53fl oz 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-29T23:18:33Z",
-        expiresAt: "2026-12-30T23:18:33Z",
+        observedAt: "2026-12-30T23:18:45Z",
+        expiresAt: "2026-12-31T23:18:45Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -4255,8 +4255,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Mela B3 Dark Spot Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-29T23:48:39Z",
-        expiresAt: "2026-12-30T23:48:39Z",
+        observedAt: "2026-12-30T23:18:37Z",
+        expiresAt: "2026-12-31T23:18:37Z",
         stock: "out-of-stock",
         available: false,
         priceComparison: "exclude",
