@@ -6111,8 +6111,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-29T06:17:54Z",
-        expiresAt: "2026-12-30T06:17:54Z",
+        observedAt: "2026-12-30T05:48:11Z",
+        expiresAt: "2026-12-31T05:48:11Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7603,8 +7603,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Neutrogena Moisturizing Body Oil, Light Sesame Formula Original | 8.5 fl oz",
       "8.5 fl oz",
       {
-        observedAt: "2026-12-29T06:18:05Z",
-        expiresAt: "2026-12-30T06:18:05Z",
+        observedAt: "2026-12-30T05:48:15Z",
+        expiresAt: "2026-12-31T05:48:15Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
