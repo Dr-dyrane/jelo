@@ -1373,8 +1373,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Some By Mi Aha.Bha.Pha 30 Days Miracle Toner 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-30T22:48:07Z",
-        expiresAt: "2026-12-31T22:48:07Z",
+        observedAt: "2026-12-31T21:48:45Z",
+        expiresAt: "2027-01-01T21:48:45Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3101,8 +3101,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Ceramide Foaming Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-30T22:47:56Z",
-        expiresAt: "2026-12-31T22:47:56Z",
+        observedAt: "2026-12-31T21:48:35Z",
+        expiresAt: "2027-01-01T21:48:35Z",
         stock: "in-stock",
         available: true,
         priceComparison: "exclude",
@@ -3887,8 +3887,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "AQUA RICH Hydrate + Protect Body Lotion (Ceramide) 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-30T22:48:06Z",
-        expiresAt: "2026-12-31T22:48:06Z",
+        observedAt: "2026-12-31T21:48:43Z",
+        expiresAt: "2027-01-01T21:48:43Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
