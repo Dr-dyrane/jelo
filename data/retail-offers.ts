@@ -3071,8 +3071,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Ceramide Foaming Cleanser",
       "400 ml",
       {
-        observedAt: "2026-12-30T02:17:53Z",
-        expiresAt: "2026-12-31T02:17:53Z",
+        observedAt: "2026-12-31T01:18:38Z",
+        expiresAt: "2027-01-01T01:18:38Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3240,8 +3240,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FACEFACTS CERAMIDE Oil Control Foaming Cleanser 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-30T02:17:56Z",
-        expiresAt: "2026-12-31T02:17:56Z",
+        observedAt: "2026-12-31T01:18:41Z",
+        expiresAt: "2027-01-01T01:18:41Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3425,8 +3425,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Body Lotion",
       "400 ml",
       {
-        observedAt: "2026-12-30T02:17:52Z",
-        expiresAt: "2026-12-31T02:17:52Z",
+        observedAt: "2026-12-31T01:18:38Z",
+        expiresAt: "2027-01-01T01:18:38Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -7892,8 +7892,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "AQUA RICH Bright + Glow Body Lotion (Licorice Mulberry Root Extract) 500ml",
       "500 ml",
       {
-        observedAt: "2026-12-30T02:17:56Z",
-        expiresAt: "2026-12-31T02:17:56Z",
+        observedAt: "2026-12-31T01:18:40Z",
+        expiresAt: "2027-01-01T01:18:40Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
