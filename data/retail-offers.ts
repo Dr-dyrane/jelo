@@ -517,8 +517,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "EOS Pink Champagne Wash 473ml",
       "16 fl oz / 473 ml",
       {
-        observedAt: "2026-12-28T22:48:35Z",
-        expiresAt: "2026-12-29T22:48:35Z",
+        observedAt: "2026-12-31T00:51:43Z",
+        expiresAt: "2027-01-01T00:51:43Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -1558,8 +1558,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Bright + Clear Face Cream",
       "75 ml",
       {
-        observedAt: "2026-12-30T01:47:51Z",
-        expiresAt: "2026-12-31T01:47:51Z",
+        observedAt: "2026-12-31T00:51:42Z",
+        expiresAt: "2027-01-01T00:51:42Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -2010,8 +2010,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "CeraVe Blemish Control Face Cleanser With 2% Salicylic Acid & Niacinamide Blemish-Prone Skin 236ml",
       "236 ml",
       {
-        observedAt: "2026-12-30T01:17:55Z",
-        expiresAt: "2026-12-31T01:17:55Z",
+        observedAt: "2026-12-31T00:48:35Z",
+        expiresAt: "2027-01-01T00:48:35Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6067,8 +6067,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum For Face (Oil Free) 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-30T01:47:50Z",
-        expiresAt: "2026-12-31T01:47:50Z",
+        observedAt: "2026-12-31T00:48:37Z",
+        expiresAt: "2027-01-01T00:48:37Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
