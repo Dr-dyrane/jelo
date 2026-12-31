@@ -1751,8 +1751,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Mediana Leave-in Conditioning Milk - 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-31T00:17:57Z",
-        expiresAt: "2027-01-01T00:17:57Z",
+        observedAt: "2026-12-31T23:19:31Z",
+        expiresAt: "2027-01-01T23:19:31Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -4255,8 +4255,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Mela B3 Dark Spot Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-30T23:18:37Z",
-        expiresAt: "2026-12-31T23:18:37Z",
+        observedAt: "2026-12-31T23:19:32Z",
+        expiresAt: "2027-01-01T23:19:32Z",
         stock: "out-of-stock",
         available: false,
         priceComparison: "exclude",
