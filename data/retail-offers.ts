@@ -7726,8 +7726,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A-Control Azelaic Acid Cream 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-30T09:48:34Z",
-        expiresAt: "2026-12-31T09:48:34Z",
+        observedAt: "2026-12-31T09:21:31Z",
+        expiresAt: "2027-01-01T09:21:31Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
