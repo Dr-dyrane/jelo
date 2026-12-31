@@ -1751,8 +1751,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Mediana Leave-in Conditioning Milk - 250ml",
       "250 ml",
       {
-        observedAt: "2026-12-30T00:49:42Z",
-        expiresAt: "2026-12-31T00:49:42Z",
+        observedAt: "2026-12-31T00:17:57Z",
+        expiresAt: "2027-01-01T00:17:57Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7554,9 +7554,9 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "30 ml / 1.01 fl oz",
       {
         observedAt: "2026-12-30T00:49:37Z",
-        expiresAt: "2026-12-31T00:49:37Z",
-        stock: "in-stock",
-        available: true,
+        expiresAt: "2026-12-31T00:18:00Z",
+        stock: "unknown",
+        available: false,
         sellerName: "Radiant ageless beauty hub",
         verificationMethod: "retailer_page",
       },
