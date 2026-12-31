@@ -4574,8 +4574,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Oil Control Sun Gel-Cream Dry Touch SPF50+ 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-30T14:48:21Z",
-        expiresAt: "2026-12-31T14:48:21Z",
+        observedAt: "2026-12-31T14:17:52Z",
+        expiresAt: "2027-01-01T14:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6955,8 +6955,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Beauty Formulas Glowing Serum 2% Vitamin C",
       "30 ml",
       {
-        observedAt: "2026-12-30T14:48:20Z",
-        expiresAt: "2026-12-31T14:48:20Z",
+        observedAt: "2026-12-31T14:17:50Z",
+        expiresAt: "2027-01-01T14:17:50Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -7772,8 +7772,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Panoxyl Creamy Acne Wash 4% Benzoyl Peroxide 6.0O",
       "170 g",
       {
-        observedAt: "2026-12-30T14:48:21Z",
-        expiresAt: "2026-12-31T14:48:21Z",
+        observedAt: "2026-12-31T14:17:53Z",
+        expiresAt: "2027-01-01T14:17:53Z",
         stock: "out-of-stock",
         available: false,
         verificationMethod: "retailer_page",
