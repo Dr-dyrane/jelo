@@ -2540,8 +2540,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Good Molecules Hyaluronic Acid Serum",
       "30 ml / 1 oz",
       {
-        observedAt: "2026-12-30T11:47:52Z",
-        expiresAt: "2026-12-31T11:47:52Z",
+        observedAt: "2026-12-31T10:47:59Z",
+        expiresAt: "2027-01-01T10:47:59Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8283,8 +8283,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Body Butter 232ml",
       "7.7 fl oz / 232 mL",
       {
-        observedAt: "2026-12-30T11:47:51Z",
-        expiresAt: "2026-12-31T11:47:51Z",
+        observedAt: "2026-12-31T10:47:56Z",
+        expiresAt: "2027-01-01T10:47:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
