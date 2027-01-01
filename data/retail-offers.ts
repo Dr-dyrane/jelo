@@ -1631,8 +1631,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Bright + Clear Face Cream 75ml",
       "75 ml",
       {
-        observedAt: "2026-12-31T22:48:08Z",
-        expiresAt: "2027-01-01T22:48:08Z",
+        observedAt: "2027-01-01T21:48:51Z",
+        expiresAt: "2027-01-02T21:48:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3393,8 +3393,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FACEFACTS -CERAMIDE BLEMISH GEL MOISTURISER 50ML",
       "50 ml",
       {
-        observedAt: "2026-12-31T22:48:22Z",
-        expiresAt: "2027-01-01T22:48:22Z",
+        observedAt: "2027-01-01T21:48:51Z",
+        expiresAt: "2027-01-02T21:48:51Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -3455,8 +3455,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Vitamin C Body Lotion 13.53fl oz 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-31T22:48:22Z",
-        expiresAt: "2027-01-01T22:48:22Z",
+        observedAt: "2027-01-01T21:48:50Z",
+        expiresAt: "2027-01-02T21:48:50Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
