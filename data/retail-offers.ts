@@ -5164,8 +5164,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless A Control 10% Azelaic Acid Serum 30ml",
       "30 ml",
       {
-        observedAt: "2026-12-31T15:47:52Z",
-        expiresAt: "2027-01-01T15:47:52Z",
+        observedAt: "2027-01-01T14:48:07Z",
+        expiresAt: "2027-01-02T14:48:07Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
