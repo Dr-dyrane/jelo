@@ -3842,8 +3842,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Aqua Rich Hydrate + Protect Body Lotion",
       "500 ml",
       {
-        observedAt: "2026-12-31T06:47:55Z",
-        expiresAt: "2027-01-01T06:47:55Z",
+        observedAt: "2027-01-01T06:17:54Z",
+        expiresAt: "2027-01-02T06:17:54Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7434,8 +7434,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "La Roche-Posay Effaclar Purifying Foaming Gel Cleanser for Oily Sensitive Skin 400ml",
       "400 ml",
       {
-        observedAt: "2026-12-31T06:47:55Z",
-        expiresAt: "2027-01-01T06:47:55Z",
+        observedAt: "2027-01-01T06:17:52Z",
+        expiresAt: "2027-01-02T06:17:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
