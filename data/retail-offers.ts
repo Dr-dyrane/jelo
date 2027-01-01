@@ -8797,8 +8797,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Smoother Glycolic Acid Exfoliating Body Wash16.9 oz",
       "16.9 oz / 500 mL",
       {
-        observedAt: "2026-12-31T12:47:50Z",
-        expiresAt: "2027-01-01T12:47:50Z",
+        observedAt: "2027-01-01T12:17:52Z",
+        expiresAt: "2027-01-02T12:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
