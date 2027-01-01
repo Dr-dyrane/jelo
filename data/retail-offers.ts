@@ -4545,8 +4545,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Eucerin Oil Control Sun Gel-Cream Dry Touch SPF50+ 50ml",
       "50 ml",
       {
-        observedAt: "2026-12-31T03:47:56Z",
-        expiresAt: "2027-01-01T03:47:56Z",
+        observedAt: "2027-01-01T03:17:52Z",
+        expiresAt: "2027-01-02T03:17:52Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -4766,8 +4766,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "NIVEA PERFECT & RADIANT BODY LOTION 400ML",
       "400 ml",
       {
-        observedAt: "2026-12-31T03:47:54Z",
-        expiresAt: "2027-01-01T03:47:54Z",
+        observedAt: "2027-01-01T03:17:53Z",
+        expiresAt: "2027-01-02T03:17:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5042,8 +5042,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-31T03:47:54Z",
-        expiresAt: "2027-01-01T03:47:54Z",
+        observedAt: "2027-01-01T03:17:53Z",
+        expiresAt: "2027-01-02T03:17:53Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
