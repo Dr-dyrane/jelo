@@ -3673,8 +3673,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dove Skin Replenish 2% Body Wash",
       "547 ml",
       {
-        observedAt: "2026-12-31T17:47:58Z",
-        expiresAt: "2027-01-01T17:47:58Z",
+        observedAt: "2027-01-01T17:17:53Z",
+        expiresAt: "2027-01-02T17:17:53Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
