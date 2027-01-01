@@ -1541,8 +1541,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Face Facts Wonder Cream 50ml (Fragrance Free)",
       "50 ml",
       {
-        observedAt: "2026-12-31T03:47:53Z",
-        expiresAt: "2027-01-01T03:47:53Z",
+        observedAt: "2027-01-01T02:47:56Z",
+        expiresAt: "2027-01-02T02:47:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5057,8 +5057,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Balance Active Formula Salicylic Acid + Zinc Clarifying Toner 200ml",
       "200 ml",
       {
-        observedAt: "2026-12-31T03:47:53Z",
-        expiresAt: "2027-01-01T03:47:53Z",
+        observedAt: "2027-01-01T02:47:55Z",
+        expiresAt: "2027-01-02T02:47:55Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
