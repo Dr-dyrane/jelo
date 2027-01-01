@@ -1828,8 +1828,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "547 ml / 18.5 fl oz",
       {
         available: false,
-        observedAt: "2026-12-31T18:48:00Z",
-        expiresAt: "2027-01-01T18:48:00Z",
+        observedAt: "2027-01-01T18:17:55Z",
+        expiresAt: "2027-01-02T18:17:55Z",
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
       },
@@ -7033,8 +7033,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "FaceFacts Enhance Gel Cream Cleanser 150ml",
       "150 ml",
       {
-        observedAt: "2026-12-31T18:48:22Z",
-        expiresAt: "2027-01-01T18:48:22Z",
+        observedAt: "2027-01-01T18:17:55Z",
+        expiresAt: "2027-01-02T18:17:55Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
