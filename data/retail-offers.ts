@@ -613,8 +613,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "The Perfector Salicylic Acid Body Wash",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2027-01-01T03:47:50Z",
-        expiresAt: "2027-01-02T03:47:50Z",
+        observedAt: "2027-01-02T02:47:56Z",
+        expiresAt: "2027-01-03T02:47:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -5345,8 +5345,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Nineless Mela-Pro Rice & TXA Toner 200ml",
       "200 ml",
       {
-        observedAt: "2027-01-01T03:47:52Z",
-        expiresAt: "2027-01-02T03:47:52Z",
+        observedAt: "2027-01-02T02:47:56Z",
+        expiresAt: "2027-01-03T02:47:56Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
@@ -8236,8 +8236,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Energizer Mandelic Acid Body Wash 500ml",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2027-01-01T03:47:52Z",
-        expiresAt: "2027-01-02T03:47:52Z",
+        observedAt: "2027-01-02T02:47:58Z",
+        expiresAt: "2027-01-03T02:47:58Z",
         available: false,
         stock: "out-of-stock",
         verificationMethod: "retailer_page",
@@ -8422,8 +8422,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Naturium The Glow Getter Multi-Oil Hydrating Body Wash 500ml",
       "16.9 fl oz / 500 mL",
       {
-        observedAt: "2027-01-01T03:47:52Z",
-        expiresAt: "2027-01-02T03:47:52Z",
+        observedAt: "2027-01-02T02:47:56Z",
+        expiresAt: "2027-01-03T02:47:56Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
