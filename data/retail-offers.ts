@@ -195,8 +195,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Multi-Peptide Eye Cream",
       "0.5 fl oz / 15 ml",
       {
-        observedAt: "2027-01-01T04:17:51Z",
-        expiresAt: "2027-01-02T04:17:51Z",
+        observedAt: "2027-01-02T03:47:50Z",
+        expiresAt: "2027-01-03T03:47:50Z",
         available: true,
         stock: "in-stock",
         verificationMethod: "retailer_page",
