@@ -5813,8 +5813,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Everyday Gentle Foaming Face Wash - 120ml",
       "120 ml",
       {
-        observedAt: "2027-01-01T04:47:58Z",
-        expiresAt: "2027-01-02T04:47:58Z",
+        observedAt: "2027-01-02T04:17:52Z",
+        expiresAt: "2027-01-03T04:17:52Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -6111,8 +6111,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Dang Vitamin C Concentrated Serum 30ml",
       "30 ml",
       {
-        observedAt: "2027-01-01T04:47:55Z",
-        expiresAt: "2027-01-02T04:47:55Z",
+        observedAt: "2027-01-02T04:17:49Z",
+        expiresAt: "2027-01-03T04:17:49Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
@@ -7603,8 +7603,8 @@ export const verifiedRetailOffers: Record<string, Offer[]> = {
       "Neutrogena Moisturizing Body Oil, Light Sesame Formula Original | 8.5 fl oz",
       "8.5 fl oz",
       {
-        observedAt: "2027-01-01T04:47:55Z",
-        expiresAt: "2027-01-02T04:47:55Z",
+        observedAt: "2027-01-02T04:17:50Z",
+        expiresAt: "2027-01-03T04:17:50Z",
         stock: "in-stock",
         available: true,
         verificationMethod: "retailer_page",
